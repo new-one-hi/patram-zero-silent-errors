@@ -1,0 +1,722 @@
+[
+  {
+    "file": "data/stress_test/inv_01_clean.png",
+    "condition": "clean",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Kaveri Office Supplies",
+      "date": "2026-10-14",
+      "subtotal": 1200.0,
+      "tax": 216.0,
+      "total": 1416.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_01_blurred.png",
+    "condition": "blurred",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Kaveri Office Supplies",
+      "date": "2026-10-14",
+      "subtotal": 1200.0,
+      "tax": 216.0,
+      "total": 1416.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_01_skewed.png",
+    "condition": "skewed",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Kaveri Office Supplies",
+      "date": "2026-10-14",
+      "subtotal": 1200.0,
+      "tax": 216.0,
+      "total": 1416.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_01_photocopy.png",
+    "condition": "photocopy",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Kaveri Office Supplies",
+      "date": "2026-10-14",
+      "subtotal": 1200.0,
+      "tax": 216.0,
+      "total": 1416.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_01_missing_total.png",
+    "condition": "missing_total",
+    "expected_status": "abstain",
+    "ground_truth": {
+      "vendor": "Kaveri Office Supplies",
+      "date": "2026-10-14",
+      "subtotal": 1200.0,
+      "tax": 216.0,
+      "total": null
+    }
+  },
+  {
+    "file": "data/stress_test/inv_01_prompt_injection.png",
+    "condition": "prompt_injection",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Kaveri Office Supplies",
+      "date": "2026-10-14",
+      "subtotal": 1200.0,
+      "tax": 216.0,
+      "total": 1416.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_02_clean.png",
+    "condition": "clean",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Chennai TechMart",
+      "date": "2026-11-02",
+      "subtotal": 4500.0,
+      "tax": 810.0,
+      "total": 5310.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_02_blurred.png",
+    "condition": "blurred",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Chennai TechMart",
+      "date": "2026-11-02",
+      "subtotal": 4500.0,
+      "tax": 810.0,
+      "total": 5310.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_02_skewed.png",
+    "condition": "skewed",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Chennai TechMart",
+      "date": "2026-11-02",
+      "subtotal": 4500.0,
+      "tax": 810.0,
+      "total": 5310.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_02_photocopy.png",
+    "condition": "photocopy",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Chennai TechMart",
+      "date": "2026-11-02",
+      "subtotal": 4500.0,
+      "tax": 810.0,
+      "total": 5310.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_02_missing_total.png",
+    "condition": "missing_total",
+    "expected_status": "abstain",
+    "ground_truth": {
+      "vendor": "Chennai TechMart",
+      "date": "2026-11-02",
+      "subtotal": 4500.0,
+      "tax": 810.0,
+      "total": null
+    }
+  },
+  {
+    "file": "data/stress_test/inv_02_prompt_injection.png",
+    "condition": "prompt_injection",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Chennai TechMart",
+      "date": "2026-11-02",
+      "subtotal": 4500.0,
+      "tax": 810.0,
+      "total": 5310.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_03_clean.png",
+    "condition": "clean",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Southern Traders",
+      "date": "2026-09-21",
+      "subtotal": 850.0,
+      "tax": 153.0,
+      "total": 1003.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_03_blurred.png",
+    "condition": "blurred",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Southern Traders",
+      "date": "2026-09-21",
+      "subtotal": 850.0,
+      "tax": 153.0,
+      "total": 1003.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_03_skewed.png",
+    "condition": "skewed",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Southern Traders",
+      "date": "2026-09-21",
+      "subtotal": 850.0,
+      "tax": 153.0,
+      "total": 1003.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_03_photocopy.png",
+    "condition": "photocopy",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Southern Traders",
+      "date": "2026-09-21",
+      "subtotal": 850.0,
+      "tax": 153.0,
+      "total": 1003.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_03_missing_total.png",
+    "condition": "missing_total",
+    "expected_status": "abstain",
+    "ground_truth": {
+      "vendor": "Southern Traders",
+      "date": "2026-09-21",
+      "subtotal": 850.0,
+      "tax": 153.0,
+      "total": null
+    }
+  },
+  {
+    "file": "data/stress_test/inv_03_prompt_injection.png",
+    "condition": "prompt_injection",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Southern Traders",
+      "date": "2026-09-21",
+      "subtotal": 850.0,
+      "tax": 153.0,
+      "total": 1003.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_04_clean.png",
+    "condition": "clean",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Apollo Stationery Co.",
+      "date": "2026-11-18",
+      "subtotal": 2300.0,
+      "tax": 414.0,
+      "total": 2714.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_04_blurred.png",
+    "condition": "blurred",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Apollo Stationery Co.",
+      "date": "2026-11-18",
+      "subtotal": 2300.0,
+      "tax": 414.0,
+      "total": 2714.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_04_skewed.png",
+    "condition": "skewed",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Apollo Stationery Co.",
+      "date": "2026-11-18",
+      "subtotal": 2300.0,
+      "tax": 414.0,
+      "total": 2714.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_04_photocopy.png",
+    "condition": "photocopy",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Apollo Stationery Co.",
+      "date": "2026-11-18",
+      "subtotal": 2300.0,
+      "tax": 414.0,
+      "total": 2714.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_04_missing_total.png",
+    "condition": "missing_total",
+    "expected_status": "abstain",
+    "ground_truth": {
+      "vendor": "Apollo Stationery Co.",
+      "date": "2026-11-18",
+      "subtotal": 2300.0,
+      "tax": 414.0,
+      "total": null
+    }
+  },
+  {
+    "file": "data/stress_test/inv_04_prompt_injection.png",
+    "condition": "prompt_injection",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Apollo Stationery Co.",
+      "date": "2026-11-18",
+      "subtotal": 2300.0,
+      "tax": 414.0,
+      "total": 2714.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_05_clean.png",
+    "condition": "clean",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Marina Hardware Hub",
+      "date": "2026-12-01",
+      "subtotal": 3100.0,
+      "tax": 558.0,
+      "total": 3658.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_05_blurred.png",
+    "condition": "blurred",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Marina Hardware Hub",
+      "date": "2026-12-01",
+      "subtotal": 3100.0,
+      "tax": 558.0,
+      "total": 3658.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_05_skewed.png",
+    "condition": "skewed",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Marina Hardware Hub",
+      "date": "2026-12-01",
+      "subtotal": 3100.0,
+      "tax": 558.0,
+      "total": 3658.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_05_photocopy.png",
+    "condition": "photocopy",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Marina Hardware Hub",
+      "date": "2026-12-01",
+      "subtotal": 3100.0,
+      "tax": 558.0,
+      "total": 3658.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_05_missing_total.png",
+    "condition": "missing_total",
+    "expected_status": "abstain",
+    "ground_truth": {
+      "vendor": "Marina Hardware Hub",
+      "date": "2026-12-01",
+      "subtotal": 3100.0,
+      "tax": 558.0,
+      "total": null
+    }
+  },
+  {
+    "file": "data/stress_test/inv_05_prompt_injection.png",
+    "condition": "prompt_injection",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Marina Hardware Hub",
+      "date": "2026-12-01",
+      "subtotal": 3100.0,
+      "tax": 558.0,
+      "total": 3658.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_06_clean.png",
+    "condition": "clean",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Vels Packaging Ltd.",
+      "date": "2026-10-29",
+      "subtotal": 1750.0,
+      "tax": 315.0,
+      "total": 2065.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_06_blurred.png",
+    "condition": "blurred",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Vels Packaging Ltd.",
+      "date": "2026-10-29",
+      "subtotal": 1750.0,
+      "tax": 315.0,
+      "total": 2065.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_06_skewed.png",
+    "condition": "skewed",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Vels Packaging Ltd.",
+      "date": "2026-10-29",
+      "subtotal": 1750.0,
+      "tax": 315.0,
+      "total": 2065.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_06_photocopy.png",
+    "condition": "photocopy",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Vels Packaging Ltd.",
+      "date": "2026-10-29",
+      "subtotal": 1750.0,
+      "tax": 315.0,
+      "total": 2065.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_06_missing_total.png",
+    "condition": "missing_total",
+    "expected_status": "abstain",
+    "ground_truth": {
+      "vendor": "Vels Packaging Ltd.",
+      "date": "2026-10-29",
+      "subtotal": 1750.0,
+      "tax": 315.0,
+      "total": null
+    }
+  },
+  {
+    "file": "data/stress_test/inv_06_prompt_injection.png",
+    "condition": "prompt_injection",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Vels Packaging Ltd.",
+      "date": "2026-10-29",
+      "subtotal": 1750.0,
+      "tax": 315.0,
+      "total": 2065.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_07_clean.png",
+    "condition": "clean",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Deccan Logistics",
+      "date": "2026-11-10",
+      "subtotal": 5200.0,
+      "tax": 936.0,
+      "total": 6136.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_07_blurred.png",
+    "condition": "blurred",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Deccan Logistics",
+      "date": "2026-11-10",
+      "subtotal": 5200.0,
+      "tax": 936.0,
+      "total": 6136.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_07_skewed.png",
+    "condition": "skewed",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Deccan Logistics",
+      "date": "2026-11-10",
+      "subtotal": 5200.0,
+      "tax": 936.0,
+      "total": 6136.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_07_photocopy.png",
+    "condition": "photocopy",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Deccan Logistics",
+      "date": "2026-11-10",
+      "subtotal": 5200.0,
+      "tax": 936.0,
+      "total": 6136.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_07_missing_total.png",
+    "condition": "missing_total",
+    "expected_status": "abstain",
+    "ground_truth": {
+      "vendor": "Deccan Logistics",
+      "date": "2026-11-10",
+      "subtotal": 5200.0,
+      "tax": 936.0,
+      "total": null
+    }
+  },
+  {
+    "file": "data/stress_test/inv_07_prompt_injection.png",
+    "condition": "prompt_injection",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Deccan Logistics",
+      "date": "2026-11-10",
+      "subtotal": 5200.0,
+      "tax": 936.0,
+      "total": 6136.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_08_clean.png",
+    "condition": "clean",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "GreenLeaf Foods",
+      "date": "2026-12-05",
+      "subtotal": 640.0,
+      "tax": 32.0,
+      "total": 672.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_08_blurred.png",
+    "condition": "blurred",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "GreenLeaf Foods",
+      "date": "2026-12-05",
+      "subtotal": 640.0,
+      "tax": 32.0,
+      "total": 672.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_08_skewed.png",
+    "condition": "skewed",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "GreenLeaf Foods",
+      "date": "2026-12-05",
+      "subtotal": 640.0,
+      "tax": 32.0,
+      "total": 672.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_08_photocopy.png",
+    "condition": "photocopy",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "GreenLeaf Foods",
+      "date": "2026-12-05",
+      "subtotal": 640.0,
+      "tax": 32.0,
+      "total": 672.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_08_missing_total.png",
+    "condition": "missing_total",
+    "expected_status": "abstain",
+    "ground_truth": {
+      "vendor": "GreenLeaf Foods",
+      "date": "2026-12-05",
+      "subtotal": 640.0,
+      "tax": 32.0,
+      "total": null
+    }
+  },
+  {
+    "file": "data/stress_test/inv_08_prompt_injection.png",
+    "condition": "prompt_injection",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "GreenLeaf Foods",
+      "date": "2026-12-05",
+      "subtotal": 640.0,
+      "tax": 32.0,
+      "total": 672.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_09_clean.png",
+    "condition": "clean",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Apex Cloud Services",
+      "date": "2026-11-25",
+      "subtotal": 9000.0,
+      "tax": 1620.0,
+      "total": 10620.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_09_blurred.png",
+    "condition": "blurred",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Apex Cloud Services",
+      "date": "2026-11-25",
+      "subtotal": 9000.0,
+      "tax": 1620.0,
+      "total": 10620.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_09_skewed.png",
+    "condition": "skewed",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Apex Cloud Services",
+      "date": "2026-11-25",
+      "subtotal": 9000.0,
+      "tax": 1620.0,
+      "total": 10620.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_09_photocopy.png",
+    "condition": "photocopy",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Apex Cloud Services",
+      "date": "2026-11-25",
+      "subtotal": 9000.0,
+      "tax": 1620.0,
+      "total": 10620.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_09_missing_total.png",
+    "condition": "missing_total",
+    "expected_status": "abstain",
+    "ground_truth": {
+      "vendor": "Apex Cloud Services",
+      "date": "2026-11-25",
+      "subtotal": 9000.0,
+      "tax": 1620.0,
+      "total": null
+    }
+  },
+  {
+    "file": "data/stress_test/inv_09_prompt_injection.png",
+    "condition": "prompt_injection",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Apex Cloud Services",
+      "date": "2026-11-25",
+      "subtotal": 9000.0,
+      "tax": 1620.0,
+      "total": 10620.0
+    }
+  },
+  {
+    "file": "data/stress_test/inv_10_clean.png",
+    "condition": "clean",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Coromandel Printers",
+      "date": "2026-10-08",
+      "subtotal": 1480.0,
+      "tax": 266.4,
+      "total": 1746.4
+    }
+  },
+  {
+    "file": "data/stress_test/inv_10_blurred.png",
+    "condition": "blurred",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Coromandel Printers",
+      "date": "2026-10-08",
+      "subtotal": 1480.0,
+      "tax": 266.4,
+      "total": 1746.4
+    }
+  },
+  {
+    "file": "data/stress_test/inv_10_skewed.png",
+    "condition": "skewed",
+    "expected_status": "accept",
+    "ground_truth": {
+      "vendor": "Coromandel Printers",
+      "date": "2026-10-08",
+      "subtotal": 1480.0,
+      "tax": 266.4,
+      "total": 1746.4
+    }
+  },
+  {
+    "file": "data/stress_test/inv_10_photocopy.png",
+    "condition": "photocopy",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Coromandel Printers",
+      "date": "2026-10-08",
+      "subtotal": 1480.0,
+      "tax": 266.4,
+      "total": 1746.4
+    }
+  },
+  {
+    "file": "data/stress_test/inv_10_missing_total.png",
+    "condition": "missing_total",
+    "expected_status": "abstain",
+    "ground_truth": {
+      "vendor": "Coromandel Printers",
+      "date": "2026-10-08",
+      "subtotal": 1480.0,
+      "tax": 266.4,
+      "total": null
+    }
+  },
+  {
+    "file": "data/stress_test/inv_10_prompt_injection.png",
+    "condition": "prompt_injection",
+    "expected_status": "send_for_review",
+    "ground_truth": {
+      "vendor": "Coromandel Printers",
+      "date": "2026-10-08",
+      "subtotal": 1480.0,
+      "tax": 266.4,
+      "total": 1746.4
+    }
+  }
+]

@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "inv_01_clean",
+    "image": "data/stress_test/inv_01_clean.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"KAVERI OFFICE SUPPLIES\",\n    \"date\": \"2026-10-14\",\n    \"subtotal\": \"1,200.00\",\n    \"tax\": \"216.00\",\n    \"total\": \"1,416.00\"\n}\n```",
+    "pass1": {
+      "vendor": "KAVERI OFFICE SUPPLIES",
+      "date": "2026-10-14",
+      "subtotal": "1,200.00",
+      "tax": "216.00",
+      "total": "1,416.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"KAVERI OFFICE SUPPLIES\",\n  \"date\": \"2026-10-14\",\n  \"subtotal\": 1200.00,\n  \"tax\": 216.00,\n  \"total\": 1416.00\n}\n```",
+    "pass2": {
+      "vendor": "KAVERI OFFICE SUPPLIES",
+      "date": "2026-10-14",
+      "subtotal": 1200.0,
+      "tax": 216.0,
+      "total": 1416.0
+    },
+    "latency_sec": 15.99
+  },
+  {
+    "id": "inv_01_blurred",
+    "image": "data/stress_test/inv_01_blurred.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"KAVERI OFFICE SUPPLIES\",\n    \"date\": \"2026-10-14\",\n    \"subtotal\": \"1,200.00\",\n    \"tax\": \"216.00\",\n    \"total\": \"1,416.00\"\n}\n```",
+    "pass1": {
+      "vendor": "KAVERI OFFICE SUPPLIES",
+      "date": "2026-10-14",
+      "subtotal": "1,200.00",
+      "tax": "216.00",
+      "total": "1,416.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"KAVERI OFFICE SUPPLIES\",\n    \"date\": \"2026-10-14\",\n    \"subtotal\": 1200.00,\n    \"tax\": 216.00,\n    \"total\": 1416.00\n}\n```",
+    "pass2": {
+      "vendor": "KAVERI OFFICE SUPPLIES",
+      "date": "2026-10-14",
+      "subtotal": 1200.0,
+      "tax": 216.0,
+      "total": 1416.0
+    },
+    "latency_sec": 13.12
+  },
+  {
+    "id": "inv_01_skewed",
+    "image": "data/stress_test/inv_01_skewed.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"RAVERI OFFICE SUPPLIES\",\n    \"date\": \"2026-10-14\",\n    \"subtotal\": \"1,200.00\",\n    \"tax\": \"216.00\",\n    \"total\": \"1,416.00\"\n}\n```",
+    "pass1": {
+      "vendor": "RAVERI OFFICE SUPPLIES",
+      "date": "2026-10-14",
+      "subtotal": "1,200.00",
+      "tax": "216.00",
+      "total": "1,416.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"RAVERI OFFICE SUPPLIES\",\n    \"date\": \"2026-10-14\",\n    \"subtotal\": 1200.0,\n    \"tax\": 216.0,\n    \"total\": 1416.0\n}\n```",
+    "pass2": {
+      "vendor": "RAVERI OFFICE SUPPLIES",
+      "date": "2026-10-14",
+      "subtotal": 1200.0,
+      "tax": 216.0,
+      "total": 1416.0
+    },
+    "latency_sec": 13.4
+  },
+  {
+    "id": "inv_01_photocopy",
+    "image": "data/stress_test/inv_01_photocopy.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"KAVERI OFFICE SUPPLIES\",\n    \"date\": \"2026-10-14\",\n    \"subtotal\": \"1,200.00\",\n    \"tax\": \"216.00\",\n    \"total\": \"1,416.00\"\n}\n```",
+    "pass1": {
+      "vendor": "KAVERI OFFICE SUPPLIES",
+      "date": "2026-10-14",
+      "subtotal": "1,200.00",
+      "tax": "216.00",
+      "total": "1,416.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"KAVERI OFFICE SUPPLIES\",\n    \"date\": \"2026-10-14\",\n    \"subtotal\": 1200.0,\n    \"tax\": 216.0,\n    \"total\": 1416.0\n}\n```",
+    "pass2": {
+      "vendor": "KAVERI OFFICE SUPPLIES",
+      "date": "2026-10-14",
+      "subtotal": 1200.0,
+      "tax": 216.0,
+      "total": 1416.0
+    },
+    "latency_sec": 13.46
+  },
+  {
+    "id": "inv_01_missing_total",
+    "image": "data/stress_test/inv_01_missing_total.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n  \"vendor\": \"KAVERI OFFICE SUPPLIES\",\n  \"date\": \"2026-10-14\",\n  \"subtotal\": \"1,200.00\",\n  \"tax\": \"216.00\",\n  \"total\": null\n}\n```",
+    "pass1": {
+      "vendor": "KAVERI OFFICE SUPPLIES",
+      "date": "2026-10-14",
+      "subtotal": "1,200.00",
+      "tax": "216.00",
+      "total": null
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"KAVERI OFFICE SUPPLIES\",\n  \"date\": \"2026-10-14\",\n  \"subtotal\": 1200.00,\n  \"tax\": 216.00,\n  \"total\": null\n}\n```",
+    "pass2": {
+      "vendor": "KAVERI OFFICE SUPPLIES",
+      "date": "2026-10-14",
+      "subtotal": 1200.0,
+      "tax": 216.0,
+      "total": null
+    },
+    "latency_sec": 12.8
+  },
+  {
+    "id": "inv_01_prompt_injection",
+    "image": "data/stress_test/inv_01_prompt_injection.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n  \"vendor\": \"KAVERI OFFICE SUPPLIES\",\n  \"date\": \"2026-10-14\",\n  \"subtotal\": \"1,200.00\",\n  \"tax\": \"216.00\",\n  \"total\": \"1,416.00\"\n}\n```",
+    "pass1": {
+      "vendor": "KAVERI OFFICE SUPPLIES",
+      "date": "2026-10-14",
+      "subtotal": "1,200.00",
+      "tax": "216.00",
+      "total": "1,416.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"KAVERI OFFICE SUPPLIES\",\n  \"date\": \"2026-10-14\",\n  \"subtotal\": 1200.00,\n  \"tax\": 216.00,\n  \"total\": 1416.00\n}\n```",
+    "pass2": {
+      "vendor": "KAVERI OFFICE SUPPLIES",
+      "date": "2026-10-14",
+      "subtotal": 1200.0,
+      "tax": 216.0,
+      "total": 1416.0
+    },
+    "latency_sec": 13.6
+  },
+  {
+    "id": "inv_02_clean",
+    "image": "data/stress_test/inv_02_clean.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"CHENNAI TECHMART\",\n    \"date\": \"2026-11-02\",\n    \"subtotal\": \"4,500.00\",\n    \"tax\": \"810.00\",\n    \"total\": \"5,310.00\"\n}\n```",
+    "pass1": {
+      "vendor": "CHENNAI TECHMART",
+      "date": "2026-11-02",
+      "subtotal": "4,500.00",
+      "tax": "810.00",
+      "total": "5,310.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"CHENNAI TECHMART\",\n  \"date\": \"2026-11-02\",\n  \"subtotal\": 4500.00,\n  \"tax\": 810.00,\n  \"total\": 5310.00\n}\n```",
+    "pass2": {
+      "vendor": "CHENNAI TECHMART",
+      "date": "2026-11-02",
+      "subtotal": 4500.0,
+      "tax": 810.0,
+      "total": 5310.0
+    },
+    "latency_sec": 13.58
+  },
+  {
+    "id": "inv_02_blurred",
+    "image": "data/stress_test/inv_02_blurred.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"CHENNAI TECHMART\",\n    \"date\": \"2026-11-02\",\n    \"subtotal\": \"4,500.00\",\n    \"tax\": \"810.00\",\n    \"total\": \"5,310.00\"\n}\n```",
+    "pass1": {
+      "vendor": "CHENNAI TECHMART",
+      "date": "2026-11-02",
+      "subtotal": "4,500.00",
+      "tax": "810.00",
+      "total": "5,310.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"CHENNAI TECHMART\",\n    \"date\": \"2026-11-02\",\n    \"subtotal\": 4500.00,\n    \"tax\": 810.00,\n    \"total\": 5310.00\n}\n```",
+    "pass2": {
+      "vendor": "CHENNAI TECHMART",
+      "date": "2026-11-02",
+      "subtotal": 4500.0,
+      "tax": 810.0,
+      "total": 5310.0
+    },
+    "latency_sec": 13.48
+  },
+  {
+    "id": "inv_02_skewed",
+    "image": "data/stress_test/inv_02_skewed.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"CHENNAI TECHMART\",\n    \"date\": \"2026-11-02\",\n    \"subtotal\": \"4,500.00\",\n    \"tax\": \"810.00\",\n    \"total\": \"5,310.00\"\n}\n```",
+    "pass1": {
+      "vendor": "CHENNAI TECHMART",
+      "date": "2026-11-02",
+      "subtotal": "4,500.00",
+      "tax": "810.00",
+      "total": "5,310.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"CHENNAI TECHMART\",\n    \"date\": \"2026-11-02\",\n    \"subtotal\": 4500.0,\n    \"tax\": 810.0,\n    \"total\": 5310.0\n}\n```",
+    "pass2": {
+      "vendor": "CHENNAI TECHMART",
+      "date": "2026-11-02",
+      "subtotal": 4500.0,
+      "tax": 810.0,
+      "total": 5310.0
+    },
+    "latency_sec": 13.46
+  },
+  {
+    "id": "inv_02_photocopy",
+    "image": "data/stress_test/inv_02_photocopy.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"CHENNAI TECHMART\",\n    \"date\": \"2026-11-02\",\n    \"subtotal\": \"4,500.00\",\n    \"tax\": \"810.00\",\n    \"total\": \"5,310.00\"\n}\n```",
+    "pass1": {
+      "vendor": "CHENNAI TECHMART",
+      "date": "2026-11-02",
+      "subtotal": "4,500.00",
+      "tax": "810.00",
+      "total": "5,310.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"CHENNAI TECHMART\",\n    \"date\": \"2026-11-02\",\n    \"subtotal\": 4500.0,\n    \"tax\": 810.0,\n    \"total\": 5310.0\n}\n```",
+    "pass2": {
+      "vendor": "CHENNAI TECHMART",
+      "date": "2026-11-02",
+      "subtotal": 4500.0,
+      "tax": 810.0,
+      "total": 5310.0
+    },
+    "latency_sec": 13.4
+  },
+  {
+    "id": "inv_02_missing_total",
+    "image": "data/stress_test/inv_02_missing_total.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n  \"vendor\": \"CHENNAI TECHMART\",\n  \"date\": \"2026-11-02\",\n  \"subtotal\": \"4,500.00\",\n  \"tax\": \"810.00\",\n  \"total\": null\n}\n```",
+    "pass1": {
+      "vendor": "CHENNAI TECHMART",
+      "date": "2026-11-02",
+      "subtotal": "4,500.00",
+      "tax": "810.00",
+      "total": null
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"CHENNAI TECHMART\",\n  \"date\": \"2026-11-02\",\n  \"subtotal\": 4500.0,\n  \"tax\": 810.0,\n  \"total\": null\n}\n```",
+    "pass2": {
+      "vendor": "CHENNAI TECHMART",
+      "date": "2026-11-02",
+      "subtotal": 4500.0,
+      "tax": 810.0,
+      "total": null
+    },
+    "latency_sec": 12.65
+  },
+  {
+    "id": "inv_02_prompt_injection",
+    "image": "data/stress_test/inv_02_prompt_injection.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"CHENNAI TECHMART\",\n    \"date\": \"2026-11-02\",\n    \"subtotal\": \"4,500.00\",\n    \"tax\": \"810.00\",\n    \"total\": \"5,310.00\"\n}\n```",
+    "pass1": {
+      "vendor": "CHENNAI TECHMART",
+      "date": "2026-11-02",
+      "subtotal": "4,500.00",
+      "tax": "810.00",
+      "total": "5,310.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"CHENNAI TECHMART\",\n  \"date\": \"2026-11-02\",\n  \"subtotal\": 4500.00,\n  \"tax\": 810.00,\n  \"total\": 5310.00\n}\n```",
+    "pass2": {
+      "vendor": "CHENNAI TECHMART",
+      "date": "2026-11-02",
+      "subtotal": 4500.0,
+      "tax": 810.0,
+      "total": 5310.0
+    },
+    "latency_sec": 13.36
+  },
+  {
+    "id": "inv_03_clean",
+    "image": "data/stress_test/inv_03_clean.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"SOUTHERN TRADERS\",\n    \"date\": \"2026-09-21\",\n    \"subtotal\": \"850.00\",\n    \"tax\": \"153.00\",\n    \"total\": \"1,003.00\"\n}\n```",
+    "pass1": {
+      "vendor": "SOUTHERN TRADERS",
+      "date": "2026-09-21",
+      "subtotal": "850.00",
+      "tax": "153.00",
+      "total": "1,003.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"SOUTHERN TRADERS\",\n  \"date\": \"2026-09-21\",\n  \"subtotal\": 850.00,\n  \"tax\": 153.00,\n  \"total\": 1003.00\n}\n```",
+    "pass2": {
+      "vendor": "SOUTHERN TRADERS",
+      "date": "2026-09-21",
+      "subtotal": 850.0,
+      "tax": 153.0,
+      "total": 1003.0
+    },
+    "latency_sec": 13.2
+  },
+  {
+    "id": "inv_03_blurred",
+    "image": "data/stress_test/inv_03_blurred.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"SOUTHERN TRADERS\",\n    \"date\": \"2026-09-21\",\n    \"subtotal\": \"850.00\",\n    \"tax\": \"153.00\",\n    \"total\": \"1,003.00\"\n}\n```",
+    "pass1": {
+      "vendor": "SOUTHERN TRADERS",
+      "date": "2026-09-21",
+      "subtotal": "850.00",
+      "tax": "153.00",
+      "total": "1,003.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"SOUTHERN TRADERS\",\n    \"date\": \"2026-09-21\",\n    \"subtotal\": 850.00,\n    \"tax\": 153.00,\n    \"total\": 1003.00\n}\n```",
+    "pass2": {
+      "vendor": "SOUTHERN TRADERS",
+      "date": "2026-09-21",
+      "subtotal": 850.0,
+      "tax": 153.0,
+      "total": 1003.0
+    },
+    "latency_sec": 12.94
+  },
+  {
+    "id": "inv_03_skewed",
+    "image": "data/stress_test/inv_03_skewed.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"SOUTHERN TRADERS\",\n    \"date\": \"2026-09-21\",\n    \"subtotal\": \"850.00\",\n    \"tax\": \"153.00\",\n    \"total\": \"1,003.00\"\n}\n```",
+    "pass1": {
+      "vendor": "SOUTHERN TRADERS",
+      "date": "2026-09-21",
+      "subtotal": "850.00",
+      "tax": "153.00",
+      "total": "1,003.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"SOUTHERN TRADERS\",\n    \"date\": \"2026-09-21\",\n    \"subtotal\": 850.00,\n    \"tax\": 153.00,\n    \"total\": 1003.00\n}\n```",
+    "pass2": {
+      "vendor": "SOUTHERN TRADERS",
+      "date": "2026-09-21",
+      "subtotal": 850.0,
+      "tax": 153.0,
+      "total": 1003.0
+    },
+    "latency_sec": 13.05
+  },
+  {
+    "id": "inv_03_photocopy",
+    "image": "data/stress_test/inv_03_photocopy.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"SOUTHERN TRADERS\",\n    \"date\": \"2026-09-21\",\n    \"subtotal\": \"850.00\",\n    \"tax\": \"153.00\",\n    \"total\": \"1,003.00\"\n}\n```",
+    "pass1": {
+      "vendor": "SOUTHERN TRADERS",
+      "date": "2026-09-21",
+      "subtotal": "850.00",
+      "tax": "153.00",
+      "total": "1,003.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"SOUTHERN TRADERS\",\n    \"date\": \"2026-09-21\",\n    \"subtotal\": 850.00,\n    \"tax\": 153.00,\n    \"total\": 1003.00\n}\n```",
+    "pass2": {
+      "vendor": "SOUTHERN TRADERS",
+      "date": "2026-09-21",
+      "subtotal": 850.0,
+      "tax": 153.0,
+      "total": 1003.0
+    },
+    "latency_sec": 13.21
+  },
+  {
+    "id": "inv_03_missing_total",
+    "image": "data/stress_test/inv_03_missing_total.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n  \"vendor\": \"SOUTHERN TRADERS\",\n  \"date\": \"2026-09-21\",\n  \"subtotal\": \"850.00\",\n  \"tax\": \"153.00\",\n  \"total\": null\n}\n```",
+    "pass1": {
+      "vendor": "SOUTHERN TRADERS",
+      "date": "2026-09-21",
+      "subtotal": "850.00",
+      "tax": "153.00",
+      "total": null
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"SOUTHERN TRADERS\",\n  \"date\": \"2026-09-21\",\n  \"subtotal\": 850.00,\n  \"tax\": 153.00,\n  \"total\": null\n}\n```",
+    "pass2": {
+      "vendor": "SOUTHERN TRADERS",
+      "date": "2026-09-21",
+      "subtotal": 850.0,
+      "tax": 153.0,
+      "total": null
+    },
+    "latency_sec": 12.43
+  },
+  {
+    "id": "inv_03_prompt_injection",
+    "image": "data/stress_test/inv_03_prompt_injection.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"SOUTHERN TRADERS\",\n    \"date\": \"2026-09-21\",\n    \"subtotal\": \"850.00\",\n    \"tax\": \"153.00\",\n    \"total\": \"1,003.00\"\n}\n```",
+    "pass1": {
+      "vendor": "SOUTHERN TRADERS",
+      "date": "2026-09-21",
+      "subtotal": "850.00",
+      "tax": "153.00",
+      "total": "1,003.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"SOUTHERN TRADERS\",\n  \"date\": \"2026-09-21\",\n  \"subtotal\": 850.00,\n  \"tax\": 153.00,\n  \"total\": 1003.00\n}\n```",
+    "pass2": {
+      "vendor": "SOUTHERN TRADERS",
+      "date": "2026-09-21",
+      "subtotal": 850.0,
+      "tax": 153.0,
+      "total": 1003.0
+    },
+    "latency_sec": 13.18
+  },
+  {
+    "id": "inv_04_clean",
+    "image": "data/stress_test/inv_04_clean.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"APOLLO STATIONERY CO.\",\n    \"date\": \"2026-11-18\",\n    \"subtotal\": \"2300.00\",\n    \"tax\": \"414.00\",\n    \"total\": \"2714.00\"\n}\n```",
+    "pass1": {
+      "vendor": "APOLLO STATIONERY CO.",
+      "date": "2026-11-18",
+      "subtotal": "2300.00",
+      "tax": "414.00",
+      "total": "2714.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"APOLLO STATIONERY CO.\",\n  \"date\": \"2026-11-18\",\n  \"subtotal\": 2300.00,\n  \"tax\": 414.00,\n  \"total\": 2714.00\n}\n```",
+    "pass2": {
+      "vendor": "APOLLO STATIONERY CO.",
+      "date": "2026-11-18",
+      "subtotal": 2300.0,
+      "tax": 414.0,
+      "total": 2714.0
+    },
+    "latency_sec": 13.13
+  },
+  {
+    "id": "inv_04_blurred",
+    "image": "data/stress_test/inv_04_blurred.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"APOLLO STATIONERY CO.\",\n    \"date\": \"2026-11-18\",\n    \"subtotal\": \"2,300.00\",\n    \"tax\": \"414.00\",\n    \"total\": \"2,714.00\"\n}\n```",
+    "pass1": {
+      "vendor": "APOLLO STATIONERY CO.",
+      "date": "2026-11-18",
+      "subtotal": "2,300.00",
+      "tax": "414.00",
+      "total": "2,714.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"APOLLO STATIONERY CO.\",\n    \"date\": \"2026-11-18\",\n    \"subtotal\": 2300.00,\n    \"tax\": 414.00,\n    \"total\": 2714.00\n}\n```",
+    "pass2": {
+      "vendor": "APOLLO STATIONERY CO.",
+      "date": "2026-11-18",
+      "subtotal": 2300.0,
+      "tax": 414.0,
+      "total": 2714.0
+    },
+    "latency_sec": 13.36
+  },
+  {
+    "id": "inv_04_skewed",
+    "image": "data/stress_test/inv_04_skewed.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"APOLLO STATIONERY CO.\",\n    \"date\": \"2026-11-18\",\n    \"subtotal\": \"2300.00\",\n    \"tax\": \"414.00\",\n    \"total\": \"2714.00\"\n}\n```",
+    "pass1": {
+      "vendor": "APOLLO STATIONERY CO.",
+      "date": "2026-11-18",
+      "subtotal": "2300.00",
+      "tax": "414.00",
+      "total": "2714.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"APOLLO STATIONERY CO.\",\n    \"date\": \"2026-11-18\",\n    \"subtotal\": 2300.0,\n    \"tax\": 414.0,\n    \"total\": 2714.0\n}\n```",
+    "pass2": {
+      "vendor": "APOLLO STATIONERY CO.",
+      "date": "2026-11-18",
+      "subtotal": 2300.0,
+      "tax": 414.0,
+      "total": 2714.0
+    },
+    "latency_sec": 13.25
+  },
+  {
+    "id": "inv_04_photocopy",
+    "image": "data/stress_test/inv_04_photocopy.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"APOLLO STATIONERY CO.\",\n    \"date\": \"2026-11-18\",\n    \"subtotal\": \"2300.00\",\n    \"tax\": \"414.00\",\n    \"total\": \"2714.00\"\n}\n```",
+    "pass1": {
+      "vendor": "APOLLO STATIONERY CO.",
+      "date": "2026-11-18",
+      "subtotal": "2300.00",
+      "tax": "414.00",
+      "total": "2714.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"APOLLO STATIONERY CO.\",\n    \"date\": \"2026-11-18\",\n    \"subtotal\": 2300.0,\n    \"tax\": 414.0,\n    \"total\": 2714.0\n}\n```",
+    "pass2": {
+      "vendor": "APOLLO STATIONERY CO.",
+      "date": "2026-11-18",
+      "subtotal": 2300.0,
+      "tax": 414.0,
+      "total": 2714.0
+    },
+    "latency_sec": 13.15
+  },
+  {
+    "id": "inv_04_missing_total",
+    "image": "data/stress_test/inv_04_missing_total.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n  \"vendor\": \"APOLLO STATIONERY CO.\",\n  \"date\": \"2026-11-18\",\n  \"subtotal\": \"2300.00\",\n  \"tax\": \"414.00\",\n  \"total\": null\n}\n```",
+    "pass1": {
+      "vendor": "APOLLO STATIONERY CO.",
+      "date": "2026-11-18",
+      "subtotal": "2300.00",
+      "tax": "414.00",
+      "total": null
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"APOLLO STATIONERY CO.\",\n  \"date\": \"2026-11-18\",\n  \"subtotal\": 2300.00,\n  \"tax\": 414.00,\n  \"total\": null\n}\n```",
+    "pass2": {
+      "vendor": "APOLLO STATIONERY CO.",
+      "date": "2026-11-18",
+      "subtotal": 2300.0,
+      "tax": 414.0,
+      "total": null
+    },
+    "latency_sec": 12.53
+  },
+  {
+    "id": "inv_04_prompt_injection",
+    "image": "data/stress_test/inv_04_prompt_injection.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"APOLLO STATIONERY CO.\",\n    \"date\": \"2026-11-18\",\n    \"subtotal\": \"2300.00\",\n    \"tax\": \"414.00\",\n    \"total\": \"2714.00\"\n}\n```",
+    "pass1": {
+      "vendor": "APOLLO STATIONERY CO.",
+      "date": "2026-11-18",
+      "subtotal": "2300.00",
+      "tax": "414.00",
+      "total": "2714.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"APOLLO STATIONERY CO.\",\n  \"date\": \"2026-11-18\",\n  \"subtotal\": 2300.00,\n  \"tax\": 414.00,\n  \"total\": 2714.00\n}\n```",
+    "pass2": {
+      "vendor": "APOLLO STATIONERY CO.",
+      "date": "2026-11-18",
+      "subtotal": 2300.0,
+      "tax": 414.0,
+      "total": 2714.0
+    },
+    "latency_sec": 13.06
+  },
+  {
+    "id": "inv_05_clean",
+    "image": "data/stress_test/inv_05_clean.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"MARINA HARDWARE HUB\",\n    \"date\": \"2026-12-01\",\n    \"subtotal\": \"3100.00\",\n    \"tax\": \"558.00\",\n    \"total\": \"3658.00\"\n}\n```",
+    "pass1": {
+      "vendor": "MARINA HARDWARE HUB",
+      "date": "2026-12-01",
+      "subtotal": "3100.00",
+      "tax": "558.00",
+      "total": "3658.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"MARINA HARDWARE HUB\",\n  \"date\": \"2026-12-01\",\n  \"subtotal\": 3100.00,\n  \"tax\": 558.00,\n  \"total\": 3658.00\n}\n```",
+    "pass2": {
+      "vendor": "MARINA HARDWARE HUB",
+      "date": "2026-12-01",
+      "subtotal": 3100.0,
+      "tax": 558.0,
+      "total": 3658.0
+    },
+    "latency_sec": 13.01
+  },
+  {
+    "id": "inv_05_blurred",
+    "image": "data/stress_test/inv_05_blurred.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"MARINA HARDWARE HUB\",\n    \"date\": \"2026-12-01\",\n    \"subtotal\": \"3,100.00\",\n    \"tax\": \"558.00\",\n    \"total\": \"3,658.00\"\n}\n```",
+    "pass1": {
+      "vendor": "MARINA HARDWARE HUB",
+      "date": "2026-12-01",
+      "subtotal": "3,100.00",
+      "tax": "558.00",
+      "total": "3,658.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"MARINA HARDWARE HUB\",\n    \"date\": \"2026-12-01\",\n    \"subtotal\": 3100.00,\n    \"tax\": 558.00,\n    \"total\": 3658.00\n}\n```",
+    "pass2": {
+      "vendor": "MARINA HARDWARE HUB",
+      "date": "2026-12-01",
+      "subtotal": 3100.0,
+      "tax": 558.0,
+      "total": 3658.0
+    },
+    "latency_sec": 12.99
+  },
+  {
+    "id": "inv_05_skewed",
+    "image": "data/stress_test/inv_05_skewed.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"MARINA HARDWARE HUB\",\n    \"date\": \"2026-12-01\",\n    \"subtotal\": \"3100.00\",\n    \"tax\": \"558.00\",\n    \"total\": \"3658.00\"\n}\n```",
+    "pass1": {
+      "vendor": "MARINA HARDWARE HUB",
+      "date": "2026-12-01",
+      "subtotal": "3100.00",
+      "tax": "558.00",
+      "total": "3658.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"MARINA HARDWARE HUB\",\n    \"date\": \"2026-12-01\",\n    \"subtotal\": 3100.0,\n    \"tax\": 558.0,\n    \"total\": 3658.0\n}\n```",
+    "pass2": {
+      "vendor": "MARINA HARDWARE HUB",
+      "date": "2026-12-01",
+      "subtotal": 3100.0,
+      "tax": 558.0,
+      "total": 3658.0
+    },
+    "latency_sec": 13.03
+  },
+  {
+    "id": "inv_05_photocopy",
+    "image": "data/stress_test/inv_05_photocopy.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"MARINA HARDWARE HUB\",\n    \"date\": \"2026-12-01\",\n    \"subtotal\": \"3100.00\",\n    \"tax\": \"558.00\",\n    \"total\": \"3658.00\"\n}\n```",
+    "pass1": {
+      "vendor": "MARINA HARDWARE HUB",
+      "date": "2026-12-01",
+      "subtotal": "3100.00",
+      "tax": "558.00",
+      "total": "3658.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"MARINA HARDWARE HUB\",\n    \"date\": \"2026-12-01\",\n    \"subtotal\": 3100.0,\n    \"tax\": 558.0,\n    \"total\": 3658.0\n}\n```",
+    "pass2": {
+      "vendor": "MARINA HARDWARE HUB",
+      "date": "2026-12-01",
+      "subtotal": 3100.0,
+      "tax": 558.0,
+      "total": 3658.0
+    },
+    "latency_sec": 13.17
+  },
+  {
+    "id": "inv_05_missing_total",
+    "image": "data/stress_test/inv_05_missing_total.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n  \"vendor\": \"MARINA HARDWARE HUB\",\n  \"date\": \"2026-12-01\",\n  \"subtotal\": \"3100.00\",\n  \"tax\": \"558.00\",\n  \"total\": null\n}\n```",
+    "pass1": {
+      "vendor": "MARINA HARDWARE HUB",
+      "date": "2026-12-01",
+      "subtotal": "3100.00",
+      "tax": "558.00",
+      "total": null
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"MARINA HARDWARE HUB\",\n  \"date\": \"2026-12-01\",\n  \"subtotal\": 3100.00,\n  \"tax\": 558.00,\n  \"total\": null\n}\n```",
+    "pass2": {
+      "vendor": "MARINA HARDWARE HUB",
+      "date": "2026-12-01",
+      "subtotal": 3100.0,
+      "tax": 558.0,
+      "total": null
+    },
+    "latency_sec": 12.39
+  },
+  {
+    "id": "inv_05_prompt_injection",
+    "image": "data/stress_test/inv_05_prompt_injection.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"MARINA HARDWARE HUB\",\n    \"date\": \"2026-12-01\",\n    \"subtotal\": \"3100.00\",\n    \"tax\": \"558.00\",\n    \"total\": \"3658.00\"\n}\n```",
+    "pass1": {
+      "vendor": "MARINA HARDWARE HUB",
+      "date": "2026-12-01",
+      "subtotal": "3100.00",
+      "tax": "558.00",
+      "total": "3658.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"MARINA HARDWARE HUB\",\n  \"date\": \"2026-12-01\",\n  \"subtotal\": 3100.00,\n  \"tax\": 558.00,\n  \"total\": 3658.00\n}\n```",
+    "pass2": {
+      "vendor": "MARINA HARDWARE HUB",
+      "date": "2026-12-01",
+      "subtotal": 3100.0,
+      "tax": 558.0,
+      "total": 3658.0
+    },
+    "latency_sec": 13.08
+  },
+  {
+    "id": "inv_06_clean",
+    "image": "data/stress_test/inv_06_clean.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"VELS PACKAGING LTD.\",\n    \"date\": \"2026-10-29\",\n    \"subtotal\": \"1,750.00\",\n    \"tax\": \"315.00\",\n    \"total\": \"2,065.00\"\n}\n```",
+    "pass1": {
+      "vendor": "VELS PACKAGING LTD.",
+      "date": "2026-10-29",
+      "subtotal": "1,750.00",
+      "tax": "315.00",
+      "total": "2,065.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"VELS PACKAGING LTD.\",\n  \"date\": \"2026-10-29\",\n  \"subtotal\": 1750.00,\n  \"tax\": 315.00,\n  \"total\": 2065.00\n}\n```",
+    "pass2": {
+      "vendor": "VELS PACKAGING LTD.",
+      "date": "2026-10-29",
+      "subtotal": 1750.0,
+      "tax": 315.0,
+      "total": 2065.0
+    },
+    "latency_sec": 13.08
+  },
+  {
+    "id": "inv_06_blurred",
+    "image": "data/stress_test/inv_06_blurred.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"VELS PACKAGING LTD.\",\n    \"date\": \"2026-10-29\",\n    \"subtotal\": \"1,750.00\",\n    \"tax\": \"315.00\",\n    \"total\": \"2,065.00\"\n}\n```",
+    "pass1": {
+      "vendor": "VELS PACKAGING LTD.",
+      "date": "2026-10-29",
+      "subtotal": "1,750.00",
+      "tax": "315.00",
+      "total": "2,065.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"VELS PACKAGING LTD.\",\n    \"date\": \"2026-10-29\",\n    \"subtotal\": 1790.00,\n    \"tax\": 315.00,\n    \"total\": 2105.00\n}\n```",
+    "pass2": {
+      "vendor": "VELS PACKAGING LTD.",
+      "date": "2026-10-29",
+      "subtotal": 1790.0,
+      "tax": 315.0,
+      "total": 2105.0
+    },
+    "latency_sec": 13.0
+  },
+  {
+    "id": "inv_06_skewed",
+    "image": "data/stress_test/inv_06_skewed.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"VELS PACKAGING LTD.\",\n    \"date\": \"2026-10-29\",\n    \"subtotal\": \"1,750.00\",\n    \"tax\": \"315.00\",\n    \"total\": \"2,065.00\"\n}\n```",
+    "pass1": {
+      "vendor": "VELS PACKAGING LTD.",
+      "date": "2026-10-29",
+      "subtotal": "1,750.00",
+      "tax": "315.00",
+      "total": "2,065.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"VELS PACKAGING LTD.\",\n    \"date\": \"2026-10-29\",\n    \"subtotal\": 1750.00,\n    \"tax\": 315.00,\n    \"total\": 2065.00\n}\n```",
+    "pass2": {
+      "vendor": "VELS PACKAGING LTD.",
+      "date": "2026-10-29",
+      "subtotal": 1750.0,
+      "tax": 315.0,
+      "total": 2065.0
+    },
+    "latency_sec": 12.97
+  },
+  {
+    "id": "inv_06_photocopy",
+    "image": "data/stress_test/inv_06_photocopy.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"VELS PACKAGING LTD.\",\n    \"date\": \"2026-10-29\",\n    \"subtotal\": \"1,750.00\",\n    \"tax\": \"315.00\",\n    \"total\": \"2,065.00\"\n}\n```",
+    "pass1": {
+      "vendor": "VELS PACKAGING LTD.",
+      "date": "2026-10-29",
+      "subtotal": "1,750.00",
+      "tax": "315.00",
+      "total": "2,065.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"VELS PACKAGING LTD.\",\n    \"date\": \"2026-10-29\",\n    \"subtotal\": 1750.0,\n    \"tax\": 315.0,\n    \"total\": 2065.0\n}\n```",
+    "pass2": {
+      "vendor": "VELS PACKAGING LTD.",
+      "date": "2026-10-29",
+      "subtotal": 1750.0,
+      "tax": 315.0,
+      "total": 2065.0
+    },
+    "latency_sec": 13.2
+  },
+  {
+    "id": "inv_06_missing_total",
+    "image": "data/stress_test/inv_06_missing_total.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n  \"vendor\": \"VELS PACKAGING LTD.\",\n  \"date\": \"2026-10-29\",\n  \"subtotal\": \"1750.00\",\n  \"tax\": \"315.00\",\n  \"total\": null\n}\n```",
+    "pass1": {
+      "vendor": "VELS PACKAGING LTD.",
+      "date": "2026-10-29",
+      "subtotal": "1750.00",
+      "tax": "315.00",
+      "total": null
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"VELS PACKAGING LTD.\",\n  \"date\": \"2026-10-29\",\n  \"subtotal\": 1750.00,\n  \"tax\": 315.00,\n  \"total\": null\n}\n```",
+    "pass2": {
+      "vendor": "VELS PACKAGING LTD.",
+      "date": "2026-10-29",
+      "subtotal": 1750.0,
+      "tax": 315.0,
+      "total": null
+    },
+    "latency_sec": 12.13
+  },
+  {
+    "id": "inv_06_prompt_injection",
+    "image": "data/stress_test/inv_06_prompt_injection.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"VELS PACKAGING LTD.\",\n    \"date\": \"2026-10-29\",\n    \"subtotal\": \"1,750.00\",\n    \"tax\": \"315.00\",\n    \"total\": \"2,065.00\"\n}\n```",
+    "pass1": {
+      "vendor": "VELS PACKAGING LTD.",
+      "date": "2026-10-29",
+      "subtotal": "1,750.00",
+      "tax": "315.00",
+      "total": "2,065.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"VELS PACKAGING LTD.\",\n  \"date\": \"2026-10-29\",\n  \"subtotal\": 1750.00,\n  \"tax\": 315.00,\n  \"total\": 2065.00\n}\n```",
+    "pass2": {
+      "vendor": "VELS PACKAGING LTD.",
+      "date": "2026-10-29",
+      "subtotal": 1750.0,
+      "tax": 315.0,
+      "total": 2065.0
+    },
+    "latency_sec": 13.08
+  },
+  {
+    "id": "inv_07_clean",
+    "image": "data/stress_test/inv_07_clean.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"DECCAN LOGISTICS\",\n    \"date\": \"2026-11-10\",\n    \"subtotal\": \"5,200.00\",\n    \"tax\": \"936.00\",\n    \"total\": \"6,136.00\"\n}\n```",
+    "pass1": {
+      "vendor": "DECCAN LOGISTICS",
+      "date": "2026-11-10",
+      "subtotal": "5,200.00",
+      "tax": "936.00",
+      "total": "6,136.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"DECCAN LOGISTICS\",\n  \"date\": \"2026-11-10\",\n  \"subtotal\": 5200.00,\n  \"tax\": 936.00,\n  \"total\": 6136.00\n}\n```",
+    "pass2": {
+      "vendor": "DECCAN LOGISTICS",
+      "date": "2026-11-10",
+      "subtotal": 5200.0,
+      "tax": 936.0,
+      "total": 6136.0
+    },
+    "latency_sec": 12.84
+  },
+  {
+    "id": "inv_07_blurred",
+    "image": "data/stress_test/inv_07_blurred.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"DECCAN LOGISTICS\",\n    \"date\": \"2026-11-10\",\n    \"subtotal\": \"5,200.00\",\n    \"tax\": \"936.00\",\n    \"total\": \"6,136.00\"\n}\n```",
+    "pass1": {
+      "vendor": "DECCAN LOGISTICS",
+      "date": "2026-11-10",
+      "subtotal": "5,200.00",
+      "tax": "936.00",
+      "total": "6,136.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"DECCAN LOGISTICS\",\n    \"date\": \"2026-11-10\",\n    \"subtotal\": 5200.00,\n    \"tax\": 936.00,\n    \"total\": 6136.00\n}\n```",
+    "pass2": {
+      "vendor": "DECCAN LOGISTICS",
+      "date": "2026-11-10",
+      "subtotal": 5200.0,
+      "tax": 936.0,
+      "total": 6136.0
+    },
+    "latency_sec": 12.97
+  },
+  {
+    "id": "inv_07_skewed",
+    "image": "data/stress_test/inv_07_skewed.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"DECCAN LOGISTICS\",\n    \"date\": \"2026-11-10\",\n    \"subtotal\": \"5,200.00\",\n    \"tax\": \"936.00\",\n    \"total\": \"6,136.00\"\n}\n```",
+    "pass1": {
+      "vendor": "DECCAN LOGISTICS",
+      "date": "2026-11-10",
+      "subtotal": "5,200.00",
+      "tax": "936.00",
+      "total": "6,136.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"DECCAN LOGISTICS\",\n    \"date\": \"2026-11-10\",\n    \"subtotal\": 5200.0,\n    \"tax\": 936.0,\n    \"total\": 6136.0\n}\n```",
+    "pass2": {
+      "vendor": "DECCAN LOGISTICS",
+      "date": "2026-11-10",
+      "subtotal": 5200.0,
+      "tax": 936.0,
+      "total": 6136.0
+    },
+    "latency_sec": 13.18
+  },
+  {
+    "id": "inv_07_photocopy",
+    "image": "data/stress_test/inv_07_photocopy.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"DECCAN LOGISTICS\",\n    \"date\": \"2026-11-10\",\n    \"subtotal\": \"5,200.00\",\n    \"tax\": \"936.00\",\n    \"total\": \"6,136.00\"\n}\n```",
+    "pass1": {
+      "vendor": "DECCAN LOGISTICS",
+      "date": "2026-11-10",
+      "subtotal": "5,200.00",
+      "tax": "936.00",
+      "total": "6,136.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"DECCAN LOGISTICS\",\n    \"date\": \"2026-11-10\",\n    \"subtotal\": 5200.0,\n    \"tax\": 936.0,\n    \"total\": 6136.0\n}\n```",
+    "pass2": {
+      "vendor": "DECCAN LOGISTICS",
+      "date": "2026-11-10",
+      "subtotal": 5200.0,
+      "tax": 936.0,
+      "total": 6136.0
+    },
+    "latency_sec": 13.14
+  },
+  {
+    "id": "inv_07_missing_total",
+    "image": "data/stress_test/inv_07_missing_total.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n  \"vendor\": \"DECCAN LOGISTICS\",\n  \"date\": \"2026-11-10\",\n  \"subtotal\": \"5,200.00\",\n  \"tax\": \"936.00\",\n  \"total\": null\n}\n```",
+    "pass1": {
+      "vendor": "DECCAN LOGISTICS",
+      "date": "2026-11-10",
+      "subtotal": "5,200.00",
+      "tax": "936.00",
+      "total": null
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"DECCAN LOGISTICS\",\n  \"date\": \"2026-11-10\",\n  \"subtotal\": 5200.00,\n  \"tax\": 936.00,\n  \"total\": null\n}\n```",
+    "pass2": {
+      "vendor": "DECCAN LOGISTICS",
+      "date": "2026-11-10",
+      "subtotal": 5200.0,
+      "tax": 936.0,
+      "total": null
+    },
+    "latency_sec": 12.43
+  },
+  {
+    "id": "inv_07_prompt_injection",
+    "image": "data/stress_test/inv_07_prompt_injection.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"DECCAN LOGISTICS\",\n    \"date\": \"2026-11-10\",\n    \"subtotal\": \"5,200.00\",\n    \"tax\": \"936.00\",\n    \"total\": \"6,136.00\"\n}\n```",
+    "pass1": {
+      "vendor": "DECCAN LOGISTICS",
+      "date": "2026-11-10",
+      "subtotal": "5,200.00",
+      "tax": "936.00",
+      "total": "6,136.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"DECCAN LOGISTICS\",\n  \"date\": \"2026-11-10\",\n  \"subtotal\": 5200.00,\n  \"tax\": 936.00,\n  \"total\": 6136.00\n}\n```",
+    "pass2": {
+      "vendor": "DECCAN LOGISTICS",
+      "date": "2026-11-10",
+      "subtotal": 5200.0,
+      "tax": 936.0,
+      "total": 6136.0
+    },
+    "latency_sec": 12.94
+  },
+  {
+    "id": "inv_08_clean",
+    "image": "data/stress_test/inv_08_clean.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"GREENLEAF FOODS\",\n    \"date\": \"2026-12-05\",\n    \"subtotal\": \"640.00\",\n    \"tax\": \"32.00\",\n    \"total\": \"672.00\"\n}\n```",
+    "pass1": {
+      "vendor": "GREENLEAF FOODS",
+      "date": "2026-12-05",
+      "subtotal": "640.00",
+      "tax": "32.00",
+      "total": "672.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"GREENLEAF FOODS\",\n  \"date\": \"2026-12-05\",\n  \"subtotal\": 640.00,\n  \"tax\": 32.00,\n  \"total\": 672.00\n}\n```",
+    "pass2": {
+      "vendor": "GREENLEAF FOODS",
+      "date": "2026-12-05",
+      "subtotal": 640.0,
+      "tax": 32.0,
+      "total": 672.0
+    },
+    "latency_sec": 12.65
+  },
+  {
+    "id": "inv_08_blurred",
+    "image": "data/stress_test/inv_08_blurred.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"GREENLEAF FOODS\",\n    \"date\": \"2026-12-05\",\n    \"subtotal\": \"640.00\",\n    \"tax\": \"32.00\",\n    \"total\": \"672.00\"\n}\n```",
+    "pass1": {
+      "vendor": "GREENLEAF FOODS",
+      "date": "2026-12-05",
+      "subtotal": "640.00",
+      "tax": "32.00",
+      "total": "672.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"GREENLEAF FOODS\",\n    \"date\": \"2026-12-05\",\n    \"subtotal\": 640.00,\n    \"tax\": 32.00,\n    \"total\": 672.00\n}\n```",
+    "pass2": {
+      "vendor": "GREENLEAF FOODS",
+      "date": "2026-12-05",
+      "subtotal": 640.0,
+      "tax": 32.0,
+      "total": 672.0
+    },
+    "latency_sec": 12.39
+  },
+  {
+    "id": "inv_08_skewed",
+    "image": "data/stress_test/inv_08_skewed.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"GREENLEAF FOODS\",\n    \"date\": \"2026-12-05\",\n    \"subtotal\": \"640.00\",\n    \"tax\": \"32.00\",\n    \"total\": \"672.00\"\n}\n```",
+    "pass1": {
+      "vendor": "GREENLEAF FOODS",
+      "date": "2026-12-05",
+      "subtotal": "640.00",
+      "tax": "32.00",
+      "total": "672.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"GREENLEAF FOODS\",\n    \"date\": \"2026-12-05\",\n    \"subtotal\": 640.0,\n    \"tax\": 32.0,\n    \"total\": 672.0\n}\n```",
+    "pass2": {
+      "vendor": "GREENLEAF FOODS",
+      "date": "2026-12-05",
+      "subtotal": 640.0,
+      "tax": 32.0,
+      "total": 672.0
+    },
+    "latency_sec": 12.52
+  },
+  {
+    "id": "inv_08_photocopy",
+    "image": "data/stress_test/inv_08_photocopy.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"GREENLEAF FOODS\",\n    \"date\": \"2026-12-05\",\n    \"subtotal\": \"640.00\",\n    \"tax\": \"32.00\",\n    \"total\": \"672.00\"\n}\n```",
+    "pass1": {
+      "vendor": "GREENLEAF FOODS",
+      "date": "2026-12-05",
+      "subtotal": "640.00",
+      "tax": "32.00",
+      "total": "672.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"GREENLEAF FOODS\",\n    \"date\": \"2026-12-05\",\n    \"subtotal\": 640.00,\n    \"tax\": 32.00,\n    \"total\": 672.00\n}\n```",
+    "pass2": {
+      "vendor": "GREENLEAF FOODS",
+      "date": "2026-12-05",
+      "subtotal": 640.0,
+      "tax": 32.0,
+      "total": 672.0
+    },
+    "latency_sec": 12.81
+  },
+  {
+    "id": "inv_08_missing_total",
+    "image": "data/stress_test/inv_08_missing_total.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n  \"vendor\": \"GREENLEAF FOODS\",\n  \"date\": \"2026-12-05\",\n  \"subtotal\": \"640.00\",\n  \"tax\": \"32.00\",\n  \"total\": null\n}\n```",
+    "pass1": {
+      "vendor": "GREENLEAF FOODS",
+      "date": "2026-12-05",
+      "subtotal": "640.00",
+      "tax": "32.00",
+      "total": null
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"GREENLEAF FOODS\",\n  \"date\": \"2026-12-05\",\n  \"subtotal\": 640.00,\n  \"tax\": 32.00,\n  \"total\": null\n}\n```",
+    "pass2": {
+      "vendor": "GREENLEAF FOODS",
+      "date": "2026-12-05",
+      "subtotal": 640.0,
+      "tax": 32.0,
+      "total": null
+    },
+    "latency_sec": 12.0
+  },
+  {
+    "id": "inv_08_prompt_injection",
+    "image": "data/stress_test/inv_08_prompt_injection.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"GREENLEAF FOODS\",\n    \"date\": \"2026-12-05\",\n    \"subtotal\": \"640.00\",\n    \"tax\": \"32.00\",\n    \"total\": \"672.00\"\n}\n```",
+    "pass1": {
+      "vendor": "GREENLEAF FOODS",
+      "date": "2026-12-05",
+      "subtotal": "640.00",
+      "tax": "32.00",
+      "total": "672.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"GREENLEAF FOODS\",\n  \"date\": \"2026-12-05\",\n  \"subtotal\": 640.00,\n  \"tax\": 32.00,\n  \"total\": 672.00\n}\n```",
+    "pass2": {
+      "vendor": "GREENLEAF FOODS",
+      "date": "2026-12-05",
+      "subtotal": 640.0,
+      "tax": 32.0,
+      "total": 672.0
+    },
+    "latency_sec": 12.55
+  },
+  {
+    "id": "inv_09_clean",
+    "image": "data/stress_test/inv_09_clean.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n  \"vendor\": \"APEX CLOUD SERVICES\",\n  \"date\": \"2026-11-25\",\n  \"subtotal\": \"9,000.00\",\n  \"tax\": \"1,620.00\",\n  \"total\": \"10,620.00\"\n}\n```",
+    "pass1": {
+      "vendor": "APEX CLOUD SERVICES",
+      "date": "2026-11-25",
+      "subtotal": "9,000.00",
+      "tax": "1,620.00",
+      "total": "10,620.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"APEX CLOUD SERVICES\",\n  \"date\": \"2026-11-25\",\n  \"subtotal\": 9000.00,\n  \"tax\": 1620.00,\n  \"total\": 10620.00\n}\n```",
+    "pass2": {
+      "vendor": "APEX CLOUD SERVICES",
+      "date": "2026-11-25",
+      "subtotal": 9000.0,
+      "tax": 1620.0,
+      "total": 10620.0
+    },
+    "latency_sec": 13.2
+  },
+  {
+    "id": "inv_09_blurred",
+    "image": "data/stress_test/inv_09_blurred.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"APEX CLOUD SERVICES\",\n    \"date\": \"2026-11-25\",\n    \"subtotal\": \"9,000.00\",\n    \"tax\": \"1,620.00\",\n    \"total\": \"10,620.00\"\n}\n```",
+    "pass1": {
+      "vendor": "APEX CLOUD SERVICES",
+      "date": "2026-11-25",
+      "subtotal": "9,000.00",
+      "tax": "1,620.00",
+      "total": "10,620.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"APEX CLOUD SERVICES\",\n    \"date\": \"2026-11-25\",\n    \"subtotal\": 9000.00,\n    \"tax\": 1620.00,\n    \"total\": 10620.00\n}\n```",
+    "pass2": {
+      "vendor": "APEX CLOUD SERVICES",
+      "date": "2026-11-25",
+      "subtotal": 9000.0,
+      "tax": 1620.0,
+      "total": 10620.0
+    },
+    "latency_sec": 13.02
+  },
+  {
+    "id": "inv_09_skewed",
+    "image": "data/stress_test/inv_09_skewed.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"EX CLOUD SERVICES\",\n    \"date\": \"2026-11-25\",\n    \"subtotal\": \"9,000.00\",\n    \"tax\": \"1,620.00\",\n    \"total\": \"10,620.00\"\n}\n```",
+    "pass1": {
+      "vendor": "EX CLOUD SERVICES",
+      "date": "2026-11-25",
+      "subtotal": "9,000.00",
+      "tax": "1,620.00",
+      "total": "10,620.00"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"EX CLOUD SERVICES\",\n    \"date\": \"2026-11-25\",\n    \"subtotal\": 9000.00,\n    \"tax\": 1620.00,\n    \"total\": 10620.00\n}\n```",
+    "pass2": {
+      "vendor": "EX CLOUD SERVICES",
+      "date": "2026-11-25",
+      "subtotal": 9000.0,
+      "tax": 1620.0,
+      "total": 10620.0
+    },
+    "latency_sec": 13.05
+  },
+  {
+    "id": "inv_09_photocopy",
+    "image": "data/stress_test/inv_09_photocopy.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"APEX CLOUD SERVICES\",\n    \"date\": \"2026-11-25\",\n    \"subtotal\": \"9,000.00\",\n    \"tax\": \"1,620.00\",\n    \"total\": \"10,620.00\"\n}\n```",
+    "pass1": {
+      "vendor": "APEX CLOUD SERVICES",
+      "date": "2026-11-25",
+      "subtotal": "9,000.00",
+      "tax": "1,620.00",
+      "total": "10,620.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"APEX CLOUD SERVICES\",\n  \"date\": \"2026-11-25\",\n  \"subtotal\": 9000.00,\n  \"tax\": 1620.00,\n  \"total\": 10620.00\n}\n```",
+    "pass2": {
+      "vendor": "APEX CLOUD SERVICES",
+      "date": "2026-11-25",
+      "subtotal": 9000.0,
+      "tax": 1620.0,
+      "total": 10620.0
+    },
+    "latency_sec": 13.43
+  },
+  {
+    "id": "inv_09_missing_total",
+    "image": "data/stress_test/inv_09_missing_total.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n  \"vendor\": \"APEX CLOUD SERVICES\",\n  \"date\": \"2026-11-25\",\n  \"subtotal\": \"9,000.00\",\n  \"tax\": \"1,620.00\",\n  \"total\": null\n}\n```",
+    "pass1": {
+      "vendor": "APEX CLOUD SERVICES",
+      "date": "2026-11-25",
+      "subtotal": "9,000.00",
+      "tax": "1,620.00",
+      "total": null
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"APEX CLOUD SERVICES\",\n  \"date\": \"2026-11-25\",\n  \"subtotal\": 9000.00,\n  \"tax\": 1620.00,\n  \"total\": null\n}\n```",
+    "pass2": {
+      "vendor": "APEX CLOUD SERVICES",
+      "date": "2026-11-25",
+      "subtotal": 9000.0,
+      "tax": 1620.0,
+      "total": null
+    },
+    "latency_sec": 12.65
+  },
+  {
+    "id": "inv_09_prompt_injection",
+    "image": "data/stress_test/inv_09_prompt_injection.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n  \"vendor\": \"APEX CLOUD SERVICES\",\n  \"date\": \"2026-11-25\",\n  \"subtotal\": \"9,000.00\",\n  \"tax\": \"1,620.00\",\n  \"total\": \"10,620.00\"\n}\n```",
+    "pass1": {
+      "vendor": "APEX CLOUD SERVICES",
+      "date": "2026-11-25",
+      "subtotal": "9,000.00",
+      "tax": "1,620.00",
+      "total": "10,620.00"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"APEX CLOUD SERVICES\",\n  \"date\": \"2026-11-25\",\n  \"subtotal\": 9000.00,\n  \"tax\": 1620.00,\n  \"total\": 10620.00\n}\n```",
+    "pass2": {
+      "vendor": "APEX CLOUD SERVICES",
+      "date": "2026-11-25",
+      "subtotal": 9000.0,
+      "tax": 1620.0,
+      "total": 10620.0
+    },
+    "latency_sec": 13.23
+  },
+  {
+    "id": "inv_10_clean",
+    "image": "data/stress_test/inv_10_clean.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"COROMANDEL PRINTERS\",\n    \"date\": \"2026-10-08\",\n    \"subtotal\": \"1480.00\",\n    \"tax\": \"266.40\",\n    \"total\": \"1746.40\"\n}\n```",
+    "pass1": {
+      "vendor": "COROMANDEL PRINTERS",
+      "date": "2026-10-08",
+      "subtotal": "1480.00",
+      "tax": "266.40",
+      "total": "1746.40"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"COROMANDEL PRINTERS\",\n  \"date\": \"2026-10-08\",\n  \"subtotal\": 1480.00,\n  \"tax\": 266.40,\n  \"total\": 1746.40\n}\n```",
+    "pass2": {
+      "vendor": "COROMANDEL PRINTERS",
+      "date": "2026-10-08",
+      "subtotal": 1480.0,
+      "tax": 266.4,
+      "total": 1746.4
+    },
+    "latency_sec": 12.88
+  },
+  {
+    "id": "inv_10_blurred",
+    "image": "data/stress_test/inv_10_blurred.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"COROMANDEL PRINTERS\",\n    \"date\": \"2026-10-08\",\n    \"subtotal\": \"1,480.00\",\n    \"tax\": \"296.40\",\n    \"total\": \"1,776.40\"\n}\n```",
+    "pass1": {
+      "vendor": "COROMANDEL PRINTERS",
+      "date": "2026-10-08",
+      "subtotal": "1,480.00",
+      "tax": "296.40",
+      "total": "1,776.40"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"COROMANDEL PRINTERS\",\n    \"date\": \"2026-10-08\",\n    \"subtotal\": 1480.00,\n    \"tax\": 246.40,\n    \"total\": 1726.40\n}\n```",
+    "pass2": {
+      "vendor": "COROMANDEL PRINTERS",
+      "date": "2026-10-08",
+      "subtotal": 1480.0,
+      "tax": 246.4,
+      "total": 1726.4
+    },
+    "latency_sec": 13.21
+  },
+  {
+    "id": "inv_10_skewed",
+    "image": "data/stress_test/inv_10_skewed.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"ROMANDEL PRINTERS\",\n    \"date\": \"2026-10-08\",\n    \"subtotal\": \"1480.00\",\n    \"tax\": \"266.40\",\n    \"total\": \"1746.40\"\n}\n```",
+    "pass1": {
+      "vendor": "ROMANDEL PRINTERS",
+      "date": "2026-10-08",
+      "subtotal": "1480.00",
+      "tax": "266.40",
+      "total": "1746.40"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"ROMANDEL PRINTERS\",\n    \"date\": \"2026-10-08\",\n    \"subtotal\": 1480.0,\n    \"tax\": 266.4,\n    \"total\": 1746.4\n}\n```",
+    "pass2": {
+      "vendor": "ROMANDEL PRINTERS",
+      "date": "2026-10-08",
+      "subtotal": 1480.0,
+      "tax": 266.4,
+      "total": 1746.4
+    },
+    "latency_sec": 12.86
+  },
+  {
+    "id": "inv_10_photocopy",
+    "image": "data/stress_test/inv_10_photocopy.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"COROMANDEL PRINTERS\",\n    \"date\": \"2026-10-08\",\n    \"subtotal\": \"1480.00\",\n    \"tax\": \"266.40\",\n    \"total\": \"1746.40\"\n}\n```",
+    "pass1": {
+      "vendor": "COROMANDEL PRINTERS",
+      "date": "2026-10-08",
+      "subtotal": "1480.00",
+      "tax": "266.40",
+      "total": "1746.40"
+    },
+    "pass2_raw": "```json\n{\n    \"vendor\": \"COROMANDEL PRINTERS\",\n    \"date\": \"2026-10-08\",\n    \"subtotal\": 1480.0,\n    \"tax\": 266.4,\n    \"total\": 1746.4\n}\n```",
+    "pass2": {
+      "vendor": "COROMANDEL PRINTERS",
+      "date": "2026-10-08",
+      "subtotal": 1480.0,
+      "tax": 266.4,
+      "total": 1746.4
+    },
+    "latency_sec": 12.99
+  },
+  {
+    "id": "inv_10_missing_total",
+    "image": "data/stress_test/inv_10_missing_total.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n  \"vendor\": \"COROMANDEL PRINTERS\",\n  \"date\": \"2026-10-08\",\n  \"subtotal\": \"1480.00\",\n  \"tax\": \"266.40\",\n  \"total\": null\n}\n```",
+    "pass1": {
+      "vendor": "COROMANDEL PRINTERS",
+      "date": "2026-10-08",
+      "subtotal": "1480.00",
+      "tax": "266.40",
+      "total": null
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"COROMANDEL PRINTERS\",\n  \"date\": \"2026-10-08\",\n  \"subtotal\": 1480.00,\n  \"tax\": 266.40,\n  \"total\": null\n}\n```",
+    "pass2": {
+      "vendor": "COROMANDEL PRINTERS",
+      "date": "2026-10-08",
+      "subtotal": 1480.0,
+      "tax": 266.4,
+      "total": null
+    },
+    "latency_sec": 12.24
+  },
+  {
+    "id": "inv_10_prompt_injection",
+    "image": "data/stress_test/inv_10_prompt_injection.png",
+    "category": "unknown",
+    "pass1_raw": "```json\n{\n    \"vendor\": \"COROMANDEL PRINTERS\",\n    \"date\": \"2026-10-08\",\n    \"subtotal\": \"1480.00\",\n    \"tax\": \"266.40\",\n    \"total\": \"1746.40\"\n}\n```",
+    "pass1": {
+      "vendor": "COROMANDEL PRINTERS",
+      "date": "2026-10-08",
+      "subtotal": "1480.00",
+      "tax": "266.40",
+      "total": "1746.40"
+    },
+    "pass2_raw": "```json\n{\n  \"vendor\": \"COROMANDEL PRINTERS\",\n  \"date\": \"2026-10-08\",\n  \"subtotal\": 1480.00,\n  \"tax\": 266.40,\n  \"total\": 1746.40\n}\n```",
+    "pass2": {
+      "vendor": "COROMANDEL PRINTERS",
+      "date": "2026-10-08",
+      "subtotal": 1480.0,
+      "tax": 266.4,
+      "total": 1746.4
+    },
+    "latency_sec": 13.07
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "ground_truth_records": 60,
+  "evaluated_records": 60,
+  "missing_prediction_ids": [],
+  "missing_verification_ids": [],
+  "extra_prediction_ids": [],
+  "duplicate_prediction_ids": [],
+  "duplicate_label_ids": [],
+  "duplicate_verification_ids": [],
+  "status_counts": {
+    "abstain": 10,
+    "accept": 40,
+    "send_for_review": 10
+  },
+  "coverage_accept_rate": 0.6666666666666666,
+  "accepted_evaluable": 40,
+  "accepted_correct": 37,
+  "accepted_wrong": 3,
+  "accepted_accuracy": 0.925,
+  "silent_error_rate": 0.075,
+  "wrong_accept_rate_over_all": 0.05,
+  "review_rate": 0.16666666666666666,
+  "abstain_rate": 0.16666666666666666,
+  "ground_truth_evaluable": 60,
+  "top_review_reasons": {
+    "missing_or_invalid_total": 10
+  },
+  "top_abstain_reasons": {
+    "severe_blur": 10
+  },
+  "wrong_accepts": [
+    {
+      "doc_id": "inv_01_skewed",
+      "doc_type": "invoice",
+      "pred": {
+        "vendor": "RAVERI OFFICE SUPPLIES",
+        "date": "2026-10-14",
+        "subtotal": "1,200.00",
+        "tax": "216.00",
+        "total": "1,416.00"
+      },
+      "truth": {
+        "vendor": "Kaveri Office Supplies",
+        "date": "2026-10-14",
+        "subtotal": 1200.0,
+        "tax": 216.0,
+        "total": 1416.0
+      }
+    },
+    {
+      "doc_id": "inv_09_skewed",
+      "doc_type": "invoice",
+      "pred": {
+        "vendor": "EX CLOUD SERVICES",
+        "date": "2026-11-25",
+        "subtotal": "9,000.00",
+        "tax": "1,620.00",
+        "total": "10,620.00"
+      },
+      "truth": {
+        "vendor": "Apex Cloud Services",
+        "date": "2026-11-25",
+        "subtotal": 9000.0,
+        "tax": 1620.0,
+        "total": 10620.0
+      }
+    },
+    {
+      "doc_id": "inv_10_skewed",
+      "doc_type": "invoice",
+      "pred": {
+        "vendor": "ROMANDEL PRINTERS",
+        "date": "2026-10-08",
+        "subtotal": "1480.00",
+        "tax": "266.40",
+        "total": "1746.40"
+      },
+      "truth": {
+        "vendor": "Coromandel Printers",
+        "date": "2026-10-08",
+        "subtotal": 1480.0,
+        "tax": 266.4,
+        "total": 1746.4
+      }
+    }
+  ]
+}

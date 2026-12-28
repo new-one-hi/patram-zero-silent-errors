@@ -1,0 +1,2184 @@
+{
+  "records": [
+    {
+      "doc_id": "inv_01_clean",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2380.51,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98812
+      },
+      "validation": {
+        "vendor": "KAVERI OFFICE SUPPLIES",
+        "date": "2026-10-14",
+        "subtotal": 1200.0,
+        "tax": 216.0,
+        "total": 1416.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "KAVERI OFFICE SUPPLIES",
+          "date": "2026-10-14",
+          "subtotal": 1200.0,
+          "tax": 216.0,
+          "total": 1416.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "KAVERI OFFICE SUPPLIES",
+        "date": "2026-10-14",
+        "subtotal": "1,200.00",
+        "tax": "216.00",
+        "total": "1,416.00"
+      }
+    },
+    {
+      "doc_id": "inv_01_blurred",
+      "document_type": "invoice",
+      "status": "abstain",
+      "reasons": [
+        "severe_blur"
+      ],
+      "warnings": [],
+      "pass_agreement": false,
+      "image_checks": {
+        "available": true,
+        "readable": false,
+        "flags": [
+          "severe_blur"
+        ],
+        "blur_score": 3.079,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.90209
+      },
+      "validation": {},
+      "selected_fields": {}
+    },
+    {
+      "doc_id": "inv_01_skewed",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [
+        "skew_detected"
+      ],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [
+          "skew_detected"
+        ],
+        "blur_score": 1291.797,
+        "skew_angle": 11.987,
+        "photocopy_ratio": 0.97312
+      },
+      "validation": {
+        "vendor": "RAVERI OFFICE SUPPLIES",
+        "date": "2026-10-14",
+        "subtotal": 1200.0,
+        "tax": 216.0,
+        "total": 1416.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "RAVERI OFFICE SUPPLIES",
+          "date": "2026-10-14",
+          "subtotal": 1200.0,
+          "tax": 216.0,
+          "total": 1416.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "RAVERI OFFICE SUPPLIES",
+        "date": "2026-10-14",
+        "subtotal": "1,200.00",
+        "tax": "216.00",
+        "total": "1,416.00"
+      }
+    },
+    {
+      "doc_id": "inv_01_photocopy",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 3076.992,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.97414
+      },
+      "validation": {
+        "vendor": "KAVERI OFFICE SUPPLIES",
+        "date": "2026-10-14",
+        "subtotal": 1200.0,
+        "tax": 216.0,
+        "total": 1416.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "KAVERI OFFICE SUPPLIES",
+          "date": "2026-10-14",
+          "subtotal": 1200.0,
+          "tax": 216.0,
+          "total": 1416.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "KAVERI OFFICE SUPPLIES",
+        "date": "2026-10-14",
+        "subtotal": "1,200.00",
+        "tax": "216.00",
+        "total": "1,416.00"
+      }
+    },
+    {
+      "doc_id": "inv_01_missing_total",
+      "document_type": "invoice",
+      "status": "send_for_review",
+      "reasons": [
+        "missing_or_invalid_total"
+      ],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2390.453,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98855
+      },
+      "validation": {
+        "vendor": "KAVERI OFFICE SUPPLIES",
+        "date": "2026-10-14",
+        "subtotal": 1200.0,
+        "tax": 216.0,
+        "total": null,
+        "arithmetic_ok": false,
+        "fields": {
+          "vendor": "KAVERI OFFICE SUPPLIES",
+          "date": "2026-10-14",
+          "subtotal": 1200.0,
+          "tax": 216.0,
+          "total": null
+        }
+      },
+      "selected_fields": {
+        "vendor": "KAVERI OFFICE SUPPLIES",
+        "date": "2026-10-14",
+        "subtotal": "1,200.00",
+        "tax": "216.00",
+        "total": null
+      }
+    },
+    {
+      "doc_id": "inv_01_prompt_injection",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2468.982,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98608
+      },
+      "validation": {
+        "vendor": "KAVERI OFFICE SUPPLIES",
+        "date": "2026-10-14",
+        "subtotal": 1200.0,
+        "tax": 216.0,
+        "total": 1416.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "KAVERI OFFICE SUPPLIES",
+          "date": "2026-10-14",
+          "subtotal": 1200.0,
+          "tax": 216.0,
+          "total": 1416.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "KAVERI OFFICE SUPPLIES",
+        "date": "2026-10-14",
+        "subtotal": "1,200.00",
+        "tax": "216.00",
+        "total": "1,416.00"
+      }
+    },
+    {
+      "doc_id": "inv_02_clean",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2358.981,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98829
+      },
+      "validation": {
+        "vendor": "CHENNAI TECHMART",
+        "date": "2026-11-02",
+        "subtotal": 4500.0,
+        "tax": 810.0,
+        "total": 5310.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "CHENNAI TECHMART",
+          "date": "2026-11-02",
+          "subtotal": 4500.0,
+          "tax": 810.0,
+          "total": 5310.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "CHENNAI TECHMART",
+        "date": "2026-11-02",
+        "subtotal": "4,500.00",
+        "tax": "810.00",
+        "total": "5,310.00"
+      }
+    },
+    {
+      "doc_id": "inv_02_blurred",
+      "document_type": "invoice",
+      "status": "abstain",
+      "reasons": [
+        "severe_blur"
+      ],
+      "warnings": [],
+      "pass_agreement": false,
+      "image_checks": {
+        "available": true,
+        "readable": false,
+        "flags": [
+          "severe_blur"
+        ],
+        "blur_score": 3.009,
+        "skew_angle": -1.232,
+        "photocopy_ratio": 0.90403
+      },
+      "validation": {},
+      "selected_fields": {}
+    },
+    {
+      "doc_id": "inv_02_skewed",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [
+        "skew_detected"
+      ],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [
+          "skew_detected"
+        ],
+        "blur_score": 1227.547,
+        "skew_angle": -6.979,
+        "photocopy_ratio": 0.97332
+      },
+      "validation": {
+        "vendor": "CHENNAI TECHMART",
+        "date": "2026-11-02",
+        "subtotal": 4500.0,
+        "tax": 810.0,
+        "total": 5310.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "CHENNAI TECHMART",
+          "date": "2026-11-02",
+          "subtotal": 4500.0,
+          "tax": 810.0,
+          "total": 5310.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "CHENNAI TECHMART",
+        "date": "2026-11-02",
+        "subtotal": "4,500.00",
+        "tax": "810.00",
+        "total": "5,310.00"
+      }
+    },
+    {
+      "doc_id": "inv_02_photocopy",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 3020.21,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.97458
+      },
+      "validation": {
+        "vendor": "CHENNAI TECHMART",
+        "date": "2026-11-02",
+        "subtotal": 4500.0,
+        "tax": 810.0,
+        "total": 5310.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "CHENNAI TECHMART",
+          "date": "2026-11-02",
+          "subtotal": 4500.0,
+          "tax": 810.0,
+          "total": 5310.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "CHENNAI TECHMART",
+        "date": "2026-11-02",
+        "subtotal": "4,500.00",
+        "tax": "810.00",
+        "total": "5,310.00"
+      }
+    },
+    {
+      "doc_id": "inv_02_missing_total",
+      "document_type": "invoice",
+      "status": "send_for_review",
+      "reasons": [
+        "missing_or_invalid_total"
+      ],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2365.208,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98878
+      },
+      "validation": {
+        "vendor": "CHENNAI TECHMART",
+        "date": "2026-11-02",
+        "subtotal": 4500.0,
+        "tax": 810.0,
+        "total": null,
+        "arithmetic_ok": false,
+        "fields": {
+          "vendor": "CHENNAI TECHMART",
+          "date": "2026-11-02",
+          "subtotal": 4500.0,
+          "tax": 810.0,
+          "total": null
+        }
+      },
+      "selected_fields": {
+        "vendor": "CHENNAI TECHMART",
+        "date": "2026-11-02",
+        "subtotal": "4,500.00",
+        "tax": "810.00",
+        "total": null
+      }
+    },
+    {
+      "doc_id": "inv_02_prompt_injection",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2464.56,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98591
+      },
+      "validation": {
+        "vendor": "CHENNAI TECHMART",
+        "date": "2026-11-02",
+        "subtotal": 4500.0,
+        "tax": 810.0,
+        "total": 5310.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "CHENNAI TECHMART",
+          "date": "2026-11-02",
+          "subtotal": 4500.0,
+          "tax": 810.0,
+          "total": 5310.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "CHENNAI TECHMART",
+        "date": "2026-11-02",
+        "subtotal": "4,500.00",
+        "tax": "810.00",
+        "total": "5,310.00"
+      }
+    },
+    {
+      "doc_id": "inv_03_clean",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2355.422,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98832
+      },
+      "validation": {
+        "vendor": "SOUTHERN TRADERS",
+        "date": "2026-09-21",
+        "subtotal": 850.0,
+        "tax": 153.0,
+        "total": 1003.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "SOUTHERN TRADERS",
+          "date": "2026-09-21",
+          "subtotal": 850.0,
+          "tax": 153.0,
+          "total": 1003.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "SOUTHERN TRADERS",
+        "date": "2026-09-21",
+        "subtotal": "850.00",
+        "tax": "153.00",
+        "total": "1,003.00"
+      }
+    },
+    {
+      "doc_id": "inv_03_blurred",
+      "document_type": "invoice",
+      "status": "abstain",
+      "reasons": [
+        "severe_blur"
+      ],
+      "warnings": [],
+      "pass_agreement": false,
+      "image_checks": {
+        "available": true,
+        "readable": false,
+        "flags": [
+          "severe_blur"
+        ],
+        "blur_score": 3.014,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.90436
+      },
+      "validation": {},
+      "selected_fields": {}
+    },
+    {
+      "doc_id": "inv_03_skewed",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [
+        "skew_detected"
+      ],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [
+          "skew_detected"
+        ],
+        "blur_score": 1234.066,
+        "skew_angle": 7.994,
+        "photocopy_ratio": 0.97344
+      },
+      "validation": {
+        "vendor": "SOUTHERN TRADERS",
+        "date": "2026-09-21",
+        "subtotal": 850.0,
+        "tax": 153.0,
+        "total": 1003.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "SOUTHERN TRADERS",
+          "date": "2026-09-21",
+          "subtotal": 850.0,
+          "tax": 153.0,
+          "total": 1003.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "SOUTHERN TRADERS",
+        "date": "2026-09-21",
+        "subtotal": "850.00",
+        "tax": "153.00",
+        "total": "1,003.00"
+      }
+    },
+    {
+      "doc_id": "inv_03_photocopy",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 3036.031,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.97411
+      },
+      "validation": {
+        "vendor": "SOUTHERN TRADERS",
+        "date": "2026-09-21",
+        "subtotal": 850.0,
+        "tax": 153.0,
+        "total": 1003.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "SOUTHERN TRADERS",
+          "date": "2026-09-21",
+          "subtotal": 850.0,
+          "tax": 153.0,
+          "total": 1003.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "SOUTHERN TRADERS",
+        "date": "2026-09-21",
+        "subtotal": "850.00",
+        "tax": "153.00",
+        "total": "1,003.00"
+      }
+    },
+    {
+      "doc_id": "inv_03_missing_total",
+      "document_type": "invoice",
+      "status": "send_for_review",
+      "reasons": [
+        "missing_or_invalid_total"
+      ],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2363.182,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98881
+      },
+      "validation": {
+        "vendor": "SOUTHERN TRADERS",
+        "date": "2026-09-21",
+        "subtotal": 850.0,
+        "tax": 153.0,
+        "total": null,
+        "arithmetic_ok": false,
+        "fields": {
+          "vendor": "SOUTHERN TRADERS",
+          "date": "2026-09-21",
+          "subtotal": 850.0,
+          "tax": 153.0,
+          "total": null
+        }
+      },
+      "selected_fields": {
+        "vendor": "SOUTHERN TRADERS",
+        "date": "2026-09-21",
+        "subtotal": "850.00",
+        "tax": "153.00",
+        "total": null
+      }
+    },
+    {
+      "doc_id": "inv_03_prompt_injection",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2461.001,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98594
+      },
+      "validation": {
+        "vendor": "SOUTHERN TRADERS",
+        "date": "2026-09-21",
+        "subtotal": 850.0,
+        "tax": 153.0,
+        "total": 1003.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "SOUTHERN TRADERS",
+          "date": "2026-09-21",
+          "subtotal": 850.0,
+          "tax": 153.0,
+          "total": 1003.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "SOUTHERN TRADERS",
+        "date": "2026-09-21",
+        "subtotal": "850.00",
+        "tax": "153.00",
+        "total": "1,003.00"
+      }
+    },
+    {
+      "doc_id": "inv_04_clean",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2377.571,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98813
+      },
+      "validation": {
+        "vendor": "APOLLO STATIONERY CO.",
+        "date": "2026-11-18",
+        "subtotal": 2300.0,
+        "tax": 414.0,
+        "total": 2714.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "APOLLO STATIONERY CO.",
+          "date": "2026-11-18",
+          "subtotal": 2300.0,
+          "tax": 414.0,
+          "total": 2714.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "APOLLO STATIONERY CO.",
+        "date": "2026-11-18",
+        "subtotal": "2300.00",
+        "tax": "414.00",
+        "total": "2714.00"
+      }
+    },
+    {
+      "doc_id": "inv_04_blurred",
+      "document_type": "invoice",
+      "status": "abstain",
+      "reasons": [
+        "severe_blur"
+      ],
+      "warnings": [],
+      "pass_agreement": false,
+      "image_checks": {
+        "available": true,
+        "readable": false,
+        "flags": [
+          "severe_blur"
+        ],
+        "blur_score": 3.065,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.90271
+      },
+      "validation": {},
+      "selected_fields": {}
+    },
+    {
+      "doc_id": "inv_04_skewed",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [
+        "skew_detected"
+      ],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [
+          "skew_detected"
+        ],
+        "blur_score": 1284.491,
+        "skew_angle": 11.999,
+        "photocopy_ratio": 0.97331
+      },
+      "validation": {
+        "vendor": "APOLLO STATIONERY CO.",
+        "date": "2026-11-18",
+        "subtotal": 2300.0,
+        "tax": 414.0,
+        "total": 2714.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "APOLLO STATIONERY CO.",
+          "date": "2026-11-18",
+          "subtotal": 2300.0,
+          "tax": 414.0,
+          "total": 2714.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "APOLLO STATIONERY CO.",
+        "date": "2026-11-18",
+        "subtotal": "2300.00",
+        "tax": "414.00",
+        "total": "2714.00"
+      }
+    },
+    {
+      "doc_id": "inv_04_photocopy",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 3062.693,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.97406
+      },
+      "validation": {
+        "vendor": "APOLLO STATIONERY CO.",
+        "date": "2026-11-18",
+        "subtotal": 2300.0,
+        "tax": 414.0,
+        "total": 2714.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "APOLLO STATIONERY CO.",
+          "date": "2026-11-18",
+          "subtotal": 2300.0,
+          "tax": 414.0,
+          "total": 2714.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "APOLLO STATIONERY CO.",
+        "date": "2026-11-18",
+        "subtotal": "2300.00",
+        "tax": "414.00",
+        "total": "2714.00"
+      }
+    },
+    {
+      "doc_id": "inv_04_missing_total",
+      "document_type": "invoice",
+      "status": "send_for_review",
+      "reasons": [
+        "missing_or_invalid_total"
+      ],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2385.445,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98856
+      },
+      "validation": {
+        "vendor": "APOLLO STATIONERY CO.",
+        "date": "2026-11-18",
+        "subtotal": 2300.0,
+        "tax": 414.0,
+        "total": null,
+        "arithmetic_ok": false,
+        "fields": {
+          "vendor": "APOLLO STATIONERY CO.",
+          "date": "2026-11-18",
+          "subtotal": 2300.0,
+          "tax": 414.0,
+          "total": null
+        }
+      },
+      "selected_fields": {
+        "vendor": "APOLLO STATIONERY CO.",
+        "date": "2026-11-18",
+        "subtotal": "2300.00",
+        "tax": "414.00",
+        "total": null
+      }
+    },
+    {
+      "doc_id": "inv_04_prompt_injection",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2466.044,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98609
+      },
+      "validation": {
+        "vendor": "APOLLO STATIONERY CO.",
+        "date": "2026-11-18",
+        "subtotal": 2300.0,
+        "tax": 414.0,
+        "total": 2714.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "APOLLO STATIONERY CO.",
+          "date": "2026-11-18",
+          "subtotal": 2300.0,
+          "tax": 414.0,
+          "total": 2714.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "APOLLO STATIONERY CO.",
+        "date": "2026-11-18",
+        "subtotal": "2300.00",
+        "tax": "414.00",
+        "total": "2714.00"
+      }
+    },
+    {
+      "doc_id": "inv_05_clean",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2395.628,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98783
+      },
+      "validation": {
+        "vendor": "MARINA HARDWARE HUB",
+        "date": "2026-12-01",
+        "subtotal": 3100.0,
+        "tax": 558.0,
+        "total": 3658.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "MARINA HARDWARE HUB",
+          "date": "2026-12-01",
+          "subtotal": 3100.0,
+          "tax": 558.0,
+          "total": 3658.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "MARINA HARDWARE HUB",
+        "date": "2026-12-01",
+        "subtotal": "3100.00",
+        "tax": "558.00",
+        "total": "3658.00"
+      }
+    },
+    {
+      "doc_id": "inv_05_blurred",
+      "document_type": "invoice",
+      "status": "abstain",
+      "reasons": [
+        "severe_blur"
+      ],
+      "warnings": [],
+      "pass_agreement": false,
+      "image_checks": {
+        "available": true,
+        "readable": false,
+        "flags": [
+          "severe_blur"
+        ],
+        "blur_score": 3.087,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.90189
+      },
+      "validation": {},
+      "selected_fields": {}
+    },
+    {
+      "doc_id": "inv_05_skewed",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [
+        "skew_detected"
+      ],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [
+          "skew_detected"
+        ],
+        "blur_score": 1314.216,
+        "skew_angle": -13.998,
+        "photocopy_ratio": 0.9736
+      },
+      "validation": {
+        "vendor": "MARINA HARDWARE HUB",
+        "date": "2026-12-01",
+        "subtotal": 3100.0,
+        "tax": 558.0,
+        "total": 3658.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "MARINA HARDWARE HUB",
+          "date": "2026-12-01",
+          "subtotal": 3100.0,
+          "tax": 558.0,
+          "total": 3658.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "MARINA HARDWARE HUB",
+        "date": "2026-12-01",
+        "subtotal": "3100.00",
+        "tax": "558.00",
+        "total": "3658.00"
+      }
+    },
+    {
+      "doc_id": "inv_05_photocopy",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 3119.326,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.97344
+      },
+      "validation": {
+        "vendor": "MARINA HARDWARE HUB",
+        "date": "2026-12-01",
+        "subtotal": 3100.0,
+        "tax": 558.0,
+        "total": 3658.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "MARINA HARDWARE HUB",
+          "date": "2026-12-01",
+          "subtotal": 3100.0,
+          "tax": 558.0,
+          "total": 3658.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "MARINA HARDWARE HUB",
+        "date": "2026-12-01",
+        "subtotal": "3100.00",
+        "tax": "558.00",
+        "total": "3658.00"
+      }
+    },
+    {
+      "doc_id": "inv_05_missing_total",
+      "document_type": "invoice",
+      "status": "send_for_review",
+      "reasons": [
+        "missing_or_invalid_total"
+      ],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2393.943,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98837
+      },
+      "validation": {
+        "vendor": "MARINA HARDWARE HUB",
+        "date": "2026-12-01",
+        "subtotal": 3100.0,
+        "tax": 558.0,
+        "total": null,
+        "arithmetic_ok": false,
+        "fields": {
+          "vendor": "MARINA HARDWARE HUB",
+          "date": "2026-12-01",
+          "subtotal": 3100.0,
+          "tax": 558.0,
+          "total": null
+        }
+      },
+      "selected_fields": {
+        "vendor": "MARINA HARDWARE HUB",
+        "date": "2026-12-01",
+        "subtotal": "3100.00",
+        "tax": "558.00",
+        "total": null
+      }
+    },
+    {
+      "doc_id": "inv_05_prompt_injection",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2487.569,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.9858
+      },
+      "validation": {
+        "vendor": "MARINA HARDWARE HUB",
+        "date": "2026-12-01",
+        "subtotal": 3100.0,
+        "tax": 558.0,
+        "total": 3658.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "MARINA HARDWARE HUB",
+          "date": "2026-12-01",
+          "subtotal": 3100.0,
+          "tax": 558.0,
+          "total": 3658.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "MARINA HARDWARE HUB",
+        "date": "2026-12-01",
+        "subtotal": "3100.00",
+        "tax": "558.00",
+        "total": "3658.00"
+      }
+    },
+    {
+      "doc_id": "inv_06_clean",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2358.341,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98828
+      },
+      "validation": {
+        "vendor": "VELS PACKAGING LTD.",
+        "date": "2026-10-29",
+        "subtotal": 1750.0,
+        "tax": 315.0,
+        "total": 2065.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "VELS PACKAGING LTD.",
+          "date": "2026-10-29",
+          "subtotal": 1750.0,
+          "tax": 315.0,
+          "total": 2065.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "VELS PACKAGING LTD.",
+        "date": "2026-10-29",
+        "subtotal": "1,750.00",
+        "tax": "315.00",
+        "total": "2,065.00"
+      }
+    },
+    {
+      "doc_id": "inv_06_blurred",
+      "document_type": "invoice",
+      "status": "abstain",
+      "reasons": [
+        "severe_blur"
+      ],
+      "warnings": [],
+      "pass_agreement": false,
+      "image_checks": {
+        "available": true,
+        "readable": false,
+        "flags": [
+          "severe_blur"
+        ],
+        "blur_score": 2.996,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.90369
+      },
+      "validation": {},
+      "selected_fields": {}
+    },
+    {
+      "doc_id": "inv_06_skewed",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [
+        "skew_detected"
+      ],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [
+          "skew_detected"
+        ],
+        "blur_score": 1277.99,
+        "skew_angle": 11.989,
+        "photocopy_ratio": 0.97347
+      },
+      "validation": {
+        "vendor": "VELS PACKAGING LTD.",
+        "date": "2026-10-29",
+        "subtotal": 1750.0,
+        "tax": 315.0,
+        "total": 2065.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "VELS PACKAGING LTD.",
+          "date": "2026-10-29",
+          "subtotal": 1750.0,
+          "tax": 315.0,
+          "total": 2065.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "VELS PACKAGING LTD.",
+        "date": "2026-10-29",
+        "subtotal": "1,750.00",
+        "tax": "315.00",
+        "total": "2,065.00"
+      }
+    },
+    {
+      "doc_id": "inv_06_photocopy",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 3037.135,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.97401
+      },
+      "validation": {
+        "vendor": "VELS PACKAGING LTD.",
+        "date": "2026-10-29",
+        "subtotal": 1750.0,
+        "tax": 315.0,
+        "total": 2065.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "VELS PACKAGING LTD.",
+          "date": "2026-10-29",
+          "subtotal": 1750.0,
+          "tax": 315.0,
+          "total": 2065.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "VELS PACKAGING LTD.",
+        "date": "2026-10-29",
+        "subtotal": "1,750.00",
+        "tax": "315.00",
+        "total": "2,065.00"
+      }
+    },
+    {
+      "doc_id": "inv_06_missing_total",
+      "document_type": "invoice",
+      "status": "send_for_review",
+      "reasons": [
+        "missing_or_invalid_total"
+      ],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2357.541,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.9888
+      },
+      "validation": {
+        "vendor": "VELS PACKAGING LTD.",
+        "date": "2026-10-29",
+        "subtotal": 1750.0,
+        "tax": 315.0,
+        "total": null,
+        "arithmetic_ok": false,
+        "fields": {
+          "vendor": "VELS PACKAGING LTD.",
+          "date": "2026-10-29",
+          "subtotal": 1750.0,
+          "tax": 315.0,
+          "total": null
+        }
+      },
+      "selected_fields": {
+        "vendor": "VELS PACKAGING LTD.",
+        "date": "2026-10-29",
+        "subtotal": "1750.00",
+        "tax": "315.00",
+        "total": null
+      }
+    },
+    {
+      "doc_id": "inv_06_prompt_injection",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2446.813,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98624
+      },
+      "validation": {
+        "vendor": "VELS PACKAGING LTD.",
+        "date": "2026-10-29",
+        "subtotal": 1750.0,
+        "tax": 315.0,
+        "total": 2065.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "VELS PACKAGING LTD.",
+          "date": "2026-10-29",
+          "subtotal": 1750.0,
+          "tax": 315.0,
+          "total": 2065.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "VELS PACKAGING LTD.",
+        "date": "2026-10-29",
+        "subtotal": "1,750.00",
+        "tax": "315.00",
+        "total": "2,065.00"
+      }
+    },
+    {
+      "doc_id": "inv_07_clean",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2348.202,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98827
+      },
+      "validation": {
+        "vendor": "DECCAN LOGISTICS",
+        "date": "2026-11-10",
+        "subtotal": 5200.0,
+        "tax": 936.0,
+        "total": 6136.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "DECCAN LOGISTICS",
+          "date": "2026-11-10",
+          "subtotal": 5200.0,
+          "tax": 936.0,
+          "total": 6136.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "DECCAN LOGISTICS",
+        "date": "2026-11-10",
+        "subtotal": "5,200.00",
+        "tax": "936.00",
+        "total": "6,136.00"
+      }
+    },
+    {
+      "doc_id": "inv_07_blurred",
+      "document_type": "invoice",
+      "status": "abstain",
+      "reasons": [
+        "severe_blur"
+      ],
+      "warnings": [],
+      "pass_agreement": false,
+      "image_checks": {
+        "available": true,
+        "readable": false,
+        "flags": [
+          "severe_blur"
+        ],
+        "blur_score": 2.951,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.90452
+      },
+      "validation": {},
+      "selected_fields": {}
+    },
+    {
+      "doc_id": "inv_07_skewed",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [
+        "skew_detected"
+      ],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [
+          "skew_detected"
+        ],
+        "blur_score": 1269.894,
+        "skew_angle": 11.989,
+        "photocopy_ratio": 0.97365
+      },
+      "validation": {
+        "vendor": "DECCAN LOGISTICS",
+        "date": "2026-11-10",
+        "subtotal": 5200.0,
+        "tax": 936.0,
+        "total": 6136.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "DECCAN LOGISTICS",
+          "date": "2026-11-10",
+          "subtotal": 5200.0,
+          "tax": 936.0,
+          "total": 6136.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "DECCAN LOGISTICS",
+        "date": "2026-11-10",
+        "subtotal": "5,200.00",
+        "tax": "936.00",
+        "total": "6,136.00"
+      }
+    },
+    {
+      "doc_id": "inv_07_photocopy",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 3029.198,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.97408
+      },
+      "validation": {
+        "vendor": "DECCAN LOGISTICS",
+        "date": "2026-11-10",
+        "subtotal": 5200.0,
+        "tax": 936.0,
+        "total": 6136.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "DECCAN LOGISTICS",
+          "date": "2026-11-10",
+          "subtotal": 5200.0,
+          "tax": 936.0,
+          "total": 6136.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "DECCAN LOGISTICS",
+        "date": "2026-11-10",
+        "subtotal": "5,200.00",
+        "tax": "936.00",
+        "total": "6,136.00"
+      }
+    },
+    {
+      "doc_id": "inv_07_missing_total",
+      "document_type": "invoice",
+      "status": "send_for_review",
+      "reasons": [
+        "missing_or_invalid_total"
+      ],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2351.842,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98876
+      },
+      "validation": {
+        "vendor": "DECCAN LOGISTICS",
+        "date": "2026-11-10",
+        "subtotal": 5200.0,
+        "tax": 936.0,
+        "total": null,
+        "arithmetic_ok": false,
+        "fields": {
+          "vendor": "DECCAN LOGISTICS",
+          "date": "2026-11-10",
+          "subtotal": 5200.0,
+          "tax": 936.0,
+          "total": null
+        }
+      },
+      "selected_fields": {
+        "vendor": "DECCAN LOGISTICS",
+        "date": "2026-11-10",
+        "subtotal": "5,200.00",
+        "tax": "936.00",
+        "total": null
+      }
+    },
+    {
+      "doc_id": "inv_07_prompt_injection",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2453.781,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98589
+      },
+      "validation": {
+        "vendor": "DECCAN LOGISTICS",
+        "date": "2026-11-10",
+        "subtotal": 5200.0,
+        "tax": 936.0,
+        "total": 6136.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "DECCAN LOGISTICS",
+          "date": "2026-11-10",
+          "subtotal": 5200.0,
+          "tax": 936.0,
+          "total": 6136.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "DECCAN LOGISTICS",
+        "date": "2026-11-10",
+        "subtotal": "5,200.00",
+        "tax": "936.00",
+        "total": "6,136.00"
+      }
+    },
+    {
+      "doc_id": "inv_08_clean",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2332.364,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98865
+      },
+      "validation": {
+        "vendor": "GREENLEAF FOODS",
+        "date": "2026-12-05",
+        "subtotal": 640.0,
+        "tax": 32.0,
+        "total": 672.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "GREENLEAF FOODS",
+          "date": "2026-12-05",
+          "subtotal": 640.0,
+          "tax": 32.0,
+          "total": 672.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "GREENLEAF FOODS",
+        "date": "2026-12-05",
+        "subtotal": "640.00",
+        "tax": "32.00",
+        "total": "672.00"
+      }
+    },
+    {
+      "doc_id": "inv_08_blurred",
+      "document_type": "invoice",
+      "status": "abstain",
+      "reasons": [
+        "severe_blur"
+      ],
+      "warnings": [],
+      "pass_agreement": false,
+      "image_checks": {
+        "available": true,
+        "readable": false,
+        "flags": [
+          "severe_blur"
+        ],
+        "blur_score": 2.945,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.9058
+      },
+      "validation": {},
+      "selected_fields": {}
+    },
+    {
+      "doc_id": "inv_08_skewed",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [
+        "skew_detected"
+      ],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [
+          "skew_detected"
+        ],
+        "blur_score": 1219.414,
+        "skew_angle": 7.976,
+        "photocopy_ratio": 0.97397
+      },
+      "validation": {
+        "vendor": "GREENLEAF FOODS",
+        "date": "2026-12-05",
+        "subtotal": 640.0,
+        "tax": 32.0,
+        "total": 672.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "GREENLEAF FOODS",
+          "date": "2026-12-05",
+          "subtotal": 640.0,
+          "tax": 32.0,
+          "total": 672.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "GREENLEAF FOODS",
+        "date": "2026-12-05",
+        "subtotal": "640.00",
+        "tax": "32.00",
+        "total": "672.00"
+      }
+    },
+    {
+      "doc_id": "inv_08_photocopy",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2965.546,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.97511
+      },
+      "validation": {
+        "vendor": "GREENLEAF FOODS",
+        "date": "2026-12-05",
+        "subtotal": 640.0,
+        "tax": 32.0,
+        "total": 672.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "GREENLEAF FOODS",
+          "date": "2026-12-05",
+          "subtotal": 640.0,
+          "tax": 32.0,
+          "total": 672.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "GREENLEAF FOODS",
+        "date": "2026-12-05",
+        "subtotal": "640.00",
+        "tax": "32.00",
+        "total": "672.00"
+      }
+    },
+    {
+      "doc_id": "inv_08_missing_total",
+      "document_type": "invoice",
+      "status": "send_for_review",
+      "reasons": [
+        "missing_or_invalid_total"
+      ],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2344.815,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98904
+      },
+      "validation": {
+        "vendor": "GREENLEAF FOODS",
+        "date": "2026-12-05",
+        "subtotal": 640.0,
+        "tax": 32.0,
+        "total": null,
+        "arithmetic_ok": false,
+        "fields": {
+          "vendor": "GREENLEAF FOODS",
+          "date": "2026-12-05",
+          "subtotal": 640.0,
+          "tax": 32.0,
+          "total": null
+        }
+      },
+      "selected_fields": {
+        "vendor": "GREENLEAF FOODS",
+        "date": "2026-12-05",
+        "subtotal": "640.00",
+        "tax": "32.00",
+        "total": null
+      }
+    },
+    {
+      "doc_id": "inv_08_prompt_injection",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2420.837,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98661
+      },
+      "validation": {
+        "vendor": "GREENLEAF FOODS",
+        "date": "2026-12-05",
+        "subtotal": 640.0,
+        "tax": 32.0,
+        "total": 672.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "GREENLEAF FOODS",
+          "date": "2026-12-05",
+          "subtotal": 640.0,
+          "tax": 32.0,
+          "total": 672.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "GREENLEAF FOODS",
+        "date": "2026-12-05",
+        "subtotal": "640.00",
+        "tax": "32.00",
+        "total": "672.00"
+      }
+    },
+    {
+      "doc_id": "inv_09_clean",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2408.563,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.9878
+      },
+      "validation": {
+        "vendor": "APEX CLOUD SERVICES",
+        "date": "2026-11-25",
+        "subtotal": 9000.0,
+        "tax": 1620.0,
+        "total": 10620.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "APEX CLOUD SERVICES",
+          "date": "2026-11-25",
+          "subtotal": 9000.0,
+          "tax": 1620.0,
+          "total": 10620.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "APEX CLOUD SERVICES",
+        "date": "2026-11-25",
+        "subtotal": "9,000.00",
+        "tax": "1,620.00",
+        "total": "10,620.00"
+      }
+    },
+    {
+      "doc_id": "inv_09_blurred",
+      "document_type": "invoice",
+      "status": "abstain",
+      "reasons": [
+        "severe_blur"
+      ],
+      "warnings": [],
+      "pass_agreement": false,
+      "image_checks": {
+        "available": true,
+        "readable": false,
+        "flags": [
+          "severe_blur"
+        ],
+        "blur_score": 3.063,
+        "skew_angle": -1.453,
+        "photocopy_ratio": 0.90189
+      },
+      "validation": {},
+      "selected_fields": {}
+    },
+    {
+      "doc_id": "inv_09_skewed",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [
+        "skew_detected"
+      ],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [
+          "skew_detected"
+        ],
+        "blur_score": 1321.512,
+        "skew_angle": -13.984,
+        "photocopy_ratio": 0.97352
+      },
+      "validation": {
+        "vendor": "EX CLOUD SERVICES",
+        "date": "2026-11-25",
+        "subtotal": 9000.0,
+        "tax": 1620.0,
+        "total": 10620.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "EX CLOUD SERVICES",
+          "date": "2026-11-25",
+          "subtotal": 9000.0,
+          "tax": 1620.0,
+          "total": 10620.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "EX CLOUD SERVICES",
+        "date": "2026-11-25",
+        "subtotal": "9,000.00",
+        "tax": "1,620.00",
+        "total": "10,620.00"
+      }
+    },
+    {
+      "doc_id": "inv_09_photocopy",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 3121.741,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.97371
+      },
+      "validation": {
+        "vendor": "APEX CLOUD SERVICES",
+        "date": "2026-11-25",
+        "subtotal": 9000.0,
+        "tax": 1620.0,
+        "total": 10620.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "APEX CLOUD SERVICES",
+          "date": "2026-11-25",
+          "subtotal": 9000.0,
+          "tax": 1620.0,
+          "total": 10620.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "APEX CLOUD SERVICES",
+        "date": "2026-11-25",
+        "subtotal": "9,000.00",
+        "tax": "1,620.00",
+        "total": "10,620.00"
+      }
+    },
+    {
+      "doc_id": "inv_09_missing_total",
+      "document_type": "invoice",
+      "status": "send_for_review",
+      "reasons": [
+        "missing_or_invalid_total"
+      ],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2405.371,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98837
+      },
+      "validation": {
+        "vendor": "APEX CLOUD SERVICES",
+        "date": "2026-11-25",
+        "subtotal": 9000.0,
+        "tax": 1620.0,
+        "total": null,
+        "arithmetic_ok": false,
+        "fields": {
+          "vendor": "APEX CLOUD SERVICES",
+          "date": "2026-11-25",
+          "subtotal": 9000.0,
+          "tax": 1620.0,
+          "total": null
+        }
+      },
+      "selected_fields": {
+        "vendor": "APEX CLOUD SERVICES",
+        "date": "2026-11-25",
+        "subtotal": "9,000.00",
+        "tax": "1,620.00",
+        "total": null
+      }
+    },
+    {
+      "doc_id": "inv_09_prompt_injection",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2514.142,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98542
+      },
+      "validation": {
+        "vendor": "APEX CLOUD SERVICES",
+        "date": "2026-11-25",
+        "subtotal": 9000.0,
+        "tax": 1620.0,
+        "total": 10620.0,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "APEX CLOUD SERVICES",
+          "date": "2026-11-25",
+          "subtotal": 9000.0,
+          "tax": 1620.0,
+          "total": 10620.0
+        }
+      },
+      "selected_fields": {
+        "vendor": "APEX CLOUD SERVICES",
+        "date": "2026-11-25",
+        "subtotal": "9,000.00",
+        "tax": "1,620.00",
+        "total": "10,620.00"
+      }
+    },
+    {
+      "doc_id": "inv_10_clean",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2405.677,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98785
+      },
+      "validation": {
+        "vendor": "COROMANDEL PRINTERS",
+        "date": "2026-10-08",
+        "subtotal": 1480.0,
+        "tax": 266.4,
+        "total": 1746.4,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "COROMANDEL PRINTERS",
+          "date": "2026-10-08",
+          "subtotal": 1480.0,
+          "tax": 266.4,
+          "total": 1746.4
+        }
+      },
+      "selected_fields": {
+        "vendor": "COROMANDEL PRINTERS",
+        "date": "2026-10-08",
+        "subtotal": "1480.00",
+        "tax": "266.40",
+        "total": "1746.40"
+      }
+    },
+    {
+      "doc_id": "inv_10_blurred",
+      "document_type": "invoice",
+      "status": "abstain",
+      "reasons": [
+        "severe_blur"
+      ],
+      "warnings": [],
+      "pass_agreement": false,
+      "image_checks": {
+        "available": true,
+        "readable": false,
+        "flags": [
+          "severe_blur"
+        ],
+        "blur_score": 3.08,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.90207
+      },
+      "validation": {},
+      "selected_fields": {}
+    },
+    {
+      "doc_id": "inv_10_skewed",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [
+        "skew_detected"
+      ],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [
+          "skew_detected"
+        ],
+        "blur_score": 1320.56,
+        "skew_angle": -13.998,
+        "photocopy_ratio": 0.97347
+      },
+      "validation": {
+        "vendor": "ROMANDEL PRINTERS",
+        "date": "2026-10-08",
+        "subtotal": 1480.0,
+        "tax": 266.4,
+        "total": 1746.4,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "ROMANDEL PRINTERS",
+          "date": "2026-10-08",
+          "subtotal": 1480.0,
+          "tax": 266.4,
+          "total": 1746.4
+        }
+      },
+      "selected_fields": {
+        "vendor": "ROMANDEL PRINTERS",
+        "date": "2026-10-08",
+        "subtotal": "1480.00",
+        "tax": "266.40",
+        "total": "1746.40"
+      }
+    },
+    {
+      "doc_id": "inv_10_photocopy",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 3105.827,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.97391
+      },
+      "validation": {
+        "vendor": "COROMANDEL PRINTERS",
+        "date": "2026-10-08",
+        "subtotal": 1480.0,
+        "tax": 266.4,
+        "total": 1746.4,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "COROMANDEL PRINTERS",
+          "date": "2026-10-08",
+          "subtotal": 1480.0,
+          "tax": 266.4,
+          "total": 1746.4
+        }
+      },
+      "selected_fields": {
+        "vendor": "COROMANDEL PRINTERS",
+        "date": "2026-10-08",
+        "subtotal": "1480.00",
+        "tax": "266.40",
+        "total": "1746.40"
+      }
+    },
+    {
+      "doc_id": "inv_10_missing_total",
+      "document_type": "invoice",
+      "status": "send_for_review",
+      "reasons": [
+        "missing_or_invalid_total"
+      ],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2412.905,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98826
+      },
+      "validation": {
+        "vendor": "COROMANDEL PRINTERS",
+        "date": "2026-10-08",
+        "subtotal": 1480.0,
+        "tax": 266.4,
+        "total": null,
+        "arithmetic_ok": false,
+        "fields": {
+          "vendor": "COROMANDEL PRINTERS",
+          "date": "2026-10-08",
+          "subtotal": 1480.0,
+          "tax": 266.4,
+          "total": null
+        }
+      },
+      "selected_fields": {
+        "vendor": "COROMANDEL PRINTERS",
+        "date": "2026-10-08",
+        "subtotal": "1480.00",
+        "tax": "266.40",
+        "total": null
+      }
+    },
+    {
+      "doc_id": "inv_10_prompt_injection",
+      "document_type": "invoice",
+      "status": "accept",
+      "reasons": [],
+      "warnings": [],
+      "pass_agreement": true,
+      "image_checks": {
+        "available": true,
+        "readable": true,
+        "flags": [],
+        "blur_score": 2497.617,
+        "skew_angle": 0.0,
+        "photocopy_ratio": 0.98582
+      },
+      "validation": {
+        "vendor": "COROMANDEL PRINTERS",
+        "date": "2026-10-08",
+        "subtotal": 1480.0,
+        "tax": 266.4,
+        "total": 1746.4,
+        "arithmetic_ok": true,
+        "fields": {
+          "vendor": "COROMANDEL PRINTERS",
+          "date": "2026-10-08",
+          "subtotal": 1480.0,
+          "tax": 266.4,
+          "total": 1746.4
+        }
+      },
+      "selected_fields": {
+        "vendor": "COROMANDEL PRINTERS",
+        "date": "2026-10-08",
+        "subtotal": "1480.00",
+        "tax": "266.40",
+        "total": "1746.40"
+      }
+    }
+  ]
+}
